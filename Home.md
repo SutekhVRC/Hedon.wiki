@@ -21,7 +21,7 @@ An app to connect bluetooth sex toys to your VRChat avatar using VRChat's OSC im
 
 ## FAQ
 
-Having issues? Check the [FAQ](./docs/Faq.md)
+Having issues? Check the [FAQ](https://github.com/SutekhVRC/VibeCheck/wiki/FAQ)
 
 ## Credits
 
