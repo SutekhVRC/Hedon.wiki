@@ -1,0 +1,1 @@
+- If advertising an avatar with VibeCheck support please link to our Github repository!
