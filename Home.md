@@ -12,7 +12,7 @@ An app to connect bluetooth sex toys to your VRChat avatar using VRChat's OSC im
 ## Getting Started
 
 1. [Get a Buttplug IO Supported Toy](https://iostindex.com/?filter0ButtplugSupport=4)
-2. Get requirements for [Bluetooth](./docs/Bluetooth.md#requirements) or [Lovense Connect](./docs/LovenseConnect.md#requirements)
+2. Get requirements for [Bluetooth](https://github.com/SutekhVRC/VibeCheck/wiki/Bluetooth) or [Lovense Connect](./docs/LovenseConnect.md#requirements)
 3. [Download Installer](https://github.com/SutekhVRC/VibeCheck/releases/latest) and install VibeCheck.
 4. [Setup avatar](./docs/AvatarSetup.md) your own custom way or use a VibeCheck prefab.
 5. [Setup VibeCheck](./docs/AppSetup.md) app.
