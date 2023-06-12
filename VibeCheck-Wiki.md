@@ -1,4 +1,3 @@
-# VibeCheck 
 ![Banner](./docs/VibeCheckBanner.png)
 
 An app to connect bluetooth sex toys to your VRChat avatar using VRChat's OSC implementation.
