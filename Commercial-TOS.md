@@ -1,1 +1,2 @@
 - If advertising an avatar with VibeCheck support please link to our Github repository!
+- Do not bundle the vibecheck installer with the avatar, instead link to the github for installation.
