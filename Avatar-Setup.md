@@ -15,7 +15,6 @@ I have created some prefabs to make setup a bit more simple, if you don't want t
 
 - [Simple Contact Receiver](./AvatarSetup.md#simple-contact-receiver-simple)
 - [Constant system](./AvatarSetup.md#constant-to-float-conversion-constant)
-- [Contact rate system (REMAKING In-Prog)](./AvatarSetup.md#contact-rate-system-rate)
 
 ## Custom setup
 
@@ -57,19 +56,6 @@ The constant system is great for when you just want to activate a toy to whateve
 9. Put the `vibecheck/constant/out` parameter in the VibeCheck application.
 10. **IMPORTANT:** For the Constant system to function correctly you will need to disable the "Smoothing" option for every feature you want to work.
 11. Once you have uploaded the avatar make sure to click the "Refresh OSC" button in VibeCheck (In settings). Then change out and back in to your avatar.
-
-## Contact rate system (Rate) (Incomplete not in the unity package yet - Remaking)
-
-The contact rate system is a system I've been working on to allow a rate-like interaction with contacts. The faster you move a sender through the receivers the faster the motor speed will go. This system has an adjustment for the passive motor speed decrease period.
-
-1. Import [VibeCheck Prefab Package]().
-2. Import [AV3 Manager by VRLabs](https://github.com/VRLabs/Avatars-3.0-Manager/releases/latest).
-3. Place the `VibeCheck_Rate_Orifice` or `VibeCheck_Rate_Penetrator` prefab where you want it.
-5. Scale and position the prefab how you want it.
-6. Using AV3 Manager, merge `VibeCheck_Rate_FX` controller with your avatar's FX controller.
-7. Using AV3 Manager, copy the parameters from `VibeCheck_Rate_Parameters` into your avatar's parameters.
-8. Make a new sub menu in your expressions menu on your avatar. Then put the `VibeCheck_Rate_Menu` into it.
-9. Put the `vibecheck/rate/out` parameter in the VibeCheck application.
 
 # TPS & VibeCheck
 
