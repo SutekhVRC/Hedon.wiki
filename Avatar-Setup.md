@@ -13,7 +13,7 @@ VibeCheck isn't attached to any unity prefabs/setups. You can use VibeCheck with
 
 I have created some prefabs to make setup a bit more simple, if you don't want to setup your avatar completely yourself.
 
-- [Simple Contact Receiver](./AvatarSetup.md#simple-contact-receiver-simple)
+- [Simple Contact Receiver](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup#simple-contact-receiver-simple)
 - [Constant system](./AvatarSetup.md#constant-to-float-conversion-constant)
 
 ## Custom setup
