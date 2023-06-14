@@ -1,3 +1,4 @@
+# Basic Setup
 1. Run VibeCheck.
 2. If VibeCheck is your only OSC app that receives data from VRChat, skip step 3.
 3. If you are using multiple OSC apps that **Receive** data from VRChat consider using my OSC router app: [VOR](https://github.com/SutekhVRC/VOR/releases/latest). Then go to the 'Settings' tab and setup VibeCheck's OSC bind host/port to listen on.
@@ -6,7 +7,7 @@
 
 ![Toy Config](https://github.com/SutekhVRC/VibeCheck/raw/main/docs/Toy_config.png)
 
-6. Once your toy is configured/saved press on switch in the bottom left to start using VibeCheck with VRChat.
+6. Once your toy is configured/saved press the enable switch in the bottom left to start using VibeCheck with VRChat.
 7. Once you are in VRChat you will need to enable OSC in the expressions menu. If you have used OSC before with your avatar, remember to refresh the OSC config for that avatar (Click the Refresh OSC button in the VibeCheck settings menu and re-load the avatar).
 8. You should be all set now. Enjoyyyyyy ;}
 
