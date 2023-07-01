@@ -9,21 +9,32 @@ Synced parameters include:
 
 ## Endpoints
 
-### State
+#### Enable or disable VibeCheck OSC
 
-Value Type: `Boolean`
-
-Parameter Address:
-`vibecheck/api/state`
+<details>
+ <summary><code>State</code> <code><b>vibecheck/state</b></code> <code>(Enables and disables VibeCheck)</code></summary>
 
 This endpoint changes the app's OSC state. There are two states: enabled (true) and disabled (false).
 
-### Anatomy
+##### Parameters
 
-Value Type: `Boolean`
+> bool (true=enable / false=disable)
 
-Parameter Address:
-`vibecheck/api/anatomy/<ANATOMY_TYPE>/enabled`
+</details>
+
+## Toy Feature Endpoints
+
+#### Enable or disable a toy that is tagged with the inputted tag.
+
+<details>
+ <summary><code>Anatomy</code> <code><b>vibecheck/api/anatomy/<ANATOMY_TYPE>/enabled</b></code> <code>(Enables/disables all toys assigned with the specified anatomy)</code></summary>
+
+This endpoint changes the toy's enabled state. The app user can specify the anatomy tag for each toy. When the API endpoint for a specified anatomy tag is hit it will change the all the toy's features to disabled or enabled. There are two states: enabled (true) and disabled (false).
+
+##### Parameters
+
+> bool (true=enable / false=disable)
+> ANATOMY_TYPE
 
 Anatomy address parameter types (Not case-sensitive):
 ```
@@ -46,9 +57,10 @@ Nipples
 Penis
 Perineum 
 Testicles
+Thighs
 Vagina
 Vulva
 Wrist
 ```
 
-This endpoint changes the toy's enabled state. The app user can specify the anatomy tag for each toy. When the API endpoint for a specified anatomy tag is hit it will change the all the toy's features to disabled or enabled. There are two states: enabled (true) and disabled (false).
+</details>
