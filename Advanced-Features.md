@@ -27,13 +27,14 @@ This endpoint changes the app's OSC state. There are two states: enabled (true) 
 #### Enable or disable a toy that is tagged with the inputted tag.
 
 <details>
- <summary><code>Anatomy</code> <code><b>vibecheck/api/anatomy/<ANATOMY_TYPE>/enabled</b></code> <code>(Enables/disables all toys assigned with the specified anatomy)</code></summary>
+ <summary><code>Anatomy</code> <code><b>vibecheck/api/anatomy/\<ANATOMY_TYPE\>/enabled</b></code> <code>(Enables/disables all toys assigned with the specified anatomy)</code></summary>
 
 This endpoint changes the toy's enabled state. The app user can specify the anatomy tag for each toy. When the API endpoint for a specified anatomy tag is hit it will change the all the toy's features to disabled or enabled. There are two states: enabled (true) and disabled (false).
 
 ##### Parameters
 
 > bool (true=enable / false=disable)
+
 > ANATOMY_TYPE
 
 Anatomy address parameter types (Not case-sensitive):
