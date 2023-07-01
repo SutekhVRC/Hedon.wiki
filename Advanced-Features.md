@@ -9,7 +9,7 @@ Synced parameters include:
 
 # Endpoints
 
-## App Endpoints
+## App Specific Endpoints
 
 #### Enable or disable VibeCheck OSC
 
@@ -24,7 +24,7 @@ This endpoint changes the app's OSC state. There are two states: enabled (true) 
 
 </details>
 
-## Toy Feature Endpoints
+## Toy Specific Endpoints
 
 #### Enable or disable all toys that are assigned a specific anatomy tag.
 
