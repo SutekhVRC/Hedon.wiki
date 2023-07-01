@@ -24,7 +24,7 @@ This endpoint changes the app's OSC state. There are two states: enabled (true) 
 
 ## Toy Feature Endpoints
 
-#### Enable or disable a toy that is tagged with the inputted tag.
+#### Enable or disable all toys that are assigned a specific anatomy tag.
 
 <details>
  <summary><code>Anatomy</code> <code><b>vibecheck/api/anatomy/{ANATOMY_TYPE}/enabled</b></code> <code>(Enables/disables all toys assigned with the specified anatomy)</code></summary>
