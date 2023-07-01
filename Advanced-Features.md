@@ -24,7 +24,7 @@ This endpoint changes the app's OSC state. There are two states: enabled (true) 
 > bool (true=enable / false=disable)
 
 </details>
-
+------------------------------------------------------------------------------------------
 ## Toy Specific Endpoints
 
 #### Enable or disable all toys that are assigned a specific anatomy tag.
