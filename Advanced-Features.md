@@ -9,6 +9,8 @@ Synced parameters include:
 
 # Endpoints
 
+## App Endpoints
+
 #### Enable or disable VibeCheck OSC
 
 <details>
