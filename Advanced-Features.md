@@ -7,7 +7,7 @@ Synced parameters include:
 - Parameters listed in the VRCExpressionParameters script.
 - Contacts and Physbones script parameters.
 
-## Endpoints
+# Endpoints
 
 #### Enable or disable VibeCheck OSC
 
