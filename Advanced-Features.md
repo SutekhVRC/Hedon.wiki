@@ -14,7 +14,7 @@ Synced parameters include:
 #### Enable or disable VibeCheck OSC
 
 <details>
- <summary><code>State</code> <code><b>vibecheck/state</b></code> <code>(Enables and disables VibeCheck)</code></summary>
+ <summary><code>State</code> <code><b>vibecheck/state</b></code> </summary>
 
 
 This endpoint changes the app's OSC state. There are two states: enabled (true) and disabled (false).
@@ -30,7 +30,7 @@ This endpoint changes the app's OSC state. There are two states: enabled (true) 
 #### Enable or disable all toys that are assigned a specific anatomy tag.
 
 <details>
- <summary><code>Anatomy</code> <code><b>vibecheck/api/anatomy/{ANATOMY_TYPE}/enabled</b></code> <code>(Enables/disables all toys assigned with the specified anatomy)</code></summary>
+ <summary><code>Anatomy</code> <code><b>vibecheck/api/anatomy/{ANATOMY_TYPE}/enabled</b></code> </summary>
 
 
 This endpoint changes the toy's enabled state. The app user can specify the anatomy tag for each toy. When the API endpoint for a specified anatomy tag is hit it will change the all the toy's features to disabled or enabled. There are two states: enabled (true) and disabled (false).
