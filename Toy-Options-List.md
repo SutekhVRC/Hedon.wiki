@@ -15,3 +15,30 @@ The OSC data parameters are created based on the toy's name and how many of that
 `vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery`
 
 </details>
+
+### Toy Feature Options
+
+<details>
+<summary>Enabled</summary>
+
+Enable or disable the specific feature.
+
+</details>
+
+<details>
+<summary>Parameter</summary>
+
+The OSC parameter to control the feature. This parameter must be a float.
+
+</details>
+
+<details>
+<summary>Mode</summary>
+
+The float value processing mode. There are three modes: `None, Smooth, Rate`.
+
+- `None`: Set the motor to the input value directly.
+- `Smooth`: Queue the set amount of values and then set the toy motor to the average of them. (Recommend 2 for the smoothing value)
+- `Rate`: The faster the float input moves the higher the value to the toy motor.
+
+</details>
