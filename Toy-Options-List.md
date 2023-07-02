@@ -49,3 +49,32 @@ The float value processing mode. There are three modes: `None, Smooth, Rate`.
 - `Rate`: The faster the float input moves the higher the value to the toy motor.
 
 </details>
+
+<details>
+<summary>Flip Input</summary>
+
+This toggle flips float inputs after processing. This is helpful for toys that use a flipped motor input (0 == 100% && 100 == 0%).
+
+</details>
+
+<details>
+<summary>Idle</summary>
+
+**The idle value will activate after the first activation of the feature.**
+Set the idle power for a feature. Idle will activate when an input value is not being sent.
+
+</details>
+
+<details>
+<summary>Range</summary>
+
+Set the minimum and maximum input values.
+
+</details>
+
+<details>
+<summary>Simulate</summary>
+
+Simulate a value input with the given settings. This will activate the idle value as well!
+
+</details>
