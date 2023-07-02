@@ -74,6 +74,8 @@ Wrist
 
 </details>
 
+#### Send the battery life of a specific toy to VRChat as the specified avatar parameter.
+
 <details>
  <summary><code>OSC Data</code> <code>OUT</code> <code><b>{toy_name}/{toy duplicate id}/battery</b></code> </summary>
 
