@@ -16,7 +16,7 @@ Synced parameters include:
 #### Enable or disable VibeCheck OSC
 
 <details>
- <summary><code>State</code> <code><b>vibecheck/state</b></code> </summary>
+ <summary><code>State</code> <code>IN</code> <code><b>vibecheck/state</b></code> </summary>
 
 
 This endpoint changes the app's OSC state. There are two states: enabled (true) and disabled (false).
