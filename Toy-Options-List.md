@@ -16,6 +16,13 @@ The OSC data parameters are created based on the toy's name and how many of that
 
 </details>
 
+<details>
+<summary>Anatomy</summary>
+
+Assign the anatomy tag to the specific toy. This is helpful for users or prefabs/tools that use the VibeCheck OSC API to disable/enable toys based on their anatomy tag. For example: if you have multiple DPS/TPS points that toggle on and off, you can use this tag to enable all toys tagged with `Vagina` and enable all toys with `Anus`.
+
+</details>
+
 ### Toy Feature Options
 
 <details>
