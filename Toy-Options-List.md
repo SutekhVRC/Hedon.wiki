@@ -51,7 +51,7 @@ The float value processing mode. There are three modes: `None, Smooth, Rate`.
 </details>
 
 <details>
-<summary></summary>
+<summary>Linear Speed</summary>
 
 **This feature will only show on Linear feature types.**
 Set the requested linear position movement speed in milliseconds.
