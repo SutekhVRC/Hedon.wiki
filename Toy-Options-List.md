@@ -51,6 +51,14 @@ The float value processing mode. There are three modes: `None, Smooth, Rate`.
 </details>
 
 <details>
+<summary></summary>
+
+**This feature will only show on Linear feature types.**
+Set the requested linear position movement speed in milliseconds.
+
+</details>
+
+<details>
 <summary>Flip Input</summary>
 
 This toggle flips float inputs after processing. This is helpful for toys that use a flipped motor input (0 == 100% && 100 == 0%).
