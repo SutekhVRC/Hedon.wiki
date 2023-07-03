@@ -14,7 +14,3 @@
 ### Enable/Disable OSC command
 
 - VibeCheck will listen for the boolean parameter 'vibecheck/state' to be true or false. If true it will enable and scan for 10 seconds. If false it will disable the app.
-
-### Toy Settings (Wrench Icon)
-
-- OSC Data: Click the checkbox to enable a float to be sent to VRChat that is the battery life of the toy. You can use this parameter in your avatar's animation controllers. Click the address bar to copy the parameter.
