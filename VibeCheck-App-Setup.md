@@ -10,7 +10,3 @@
 6. Once your toy is configured/saved press the enable switch in the bottom left to start using VibeCheck with VRChat.
 7. Once you are in VRChat you will need to enable OSC in the expressions menu. If you have used OSC before with your avatar, remember to refresh the OSC config for that avatar (Click the Refresh OSC button in the VibeCheck settings menu and re-load the avatar).
 8. You should be all set now. Enjoyyyyyy ;}
-
-### Enable/Disable OSC command
-
-- VibeCheck will listen for the boolean parameter 'vibecheck/state' to be true or false. If true it will enable and scan for 10 seconds. If false it will disable the app.
