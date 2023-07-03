@@ -46,7 +46,7 @@ The float value processing mode. There are three modes: `None, Smooth, Rate`.
 
 - `None`: Set the motor to the input value directly.
 - `Smooth`: Queue the set amount of values and then set the toy motor to the average of them. (Recommend 2 for the smoothing value)
-- `Rate`: The faster the float input moves the higher the value to the toy motor.
+- `Rate`: The faster the float input moves the higher the value to the toy motor. The lower the number the more sensitive the rate mode is to movement, the higher the number the less sensitive it is to movement.
 
 </details>
 
