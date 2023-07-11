@@ -35,7 +35,9 @@
 - If you are using VibeCheck before version 0.1.9 make sure to plug in the bluetooth adapter before starting VibeCheck.
 
 
-# Lovense Connect - [Download desktop app Lovense Connect](https://www.lovense.com/cam-model/guides/pc-dongle)
+# Lovense Connect
+
+- [Download desktop app Lovense Connect](https://www.lovense.com/cam-model/guides/pc-dongle)
 
 The Lovense Connect API can be finnicky at times. I recommend using VibeCheck's `Lovense Connect Override` option in the settings menu.
 
