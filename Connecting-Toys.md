@@ -41,9 +41,17 @@ The Lovense Connect API can be finnicky at times. I recommend using VibeCheck's 
 
 ## How To: Lovense Connect Override
 
+### Desktop
 1. Enable by clicking the checkbox.
 2. If using the Lovense Connect app for PC you can just leave the default IP address `127.0.0.1`.
-3. If using a smartphone with Lovense Connect, the smartphone must be on the same LAN as your PC running VibeCheck. Then input the smartphone's LAN IP address.
+3. Press scan and VibeCheck should find your toys from Lovense Connect.
+
+### Smartphone
+1. Enable by clicking the checkbox.
+2. Open the Lovense Connect app on your phone and connect your toy(s).
+3. Click the shield in the top right or use your phone's wifi settings to get your phone's LAN IP.
+4. The smartphone must be on the same LAN as your PC running VibeCheck. Then input the smartphone's LAN IP address.
+5. Press scan and VibeCheck should find your toys from Lovense Connect.
 
 ## Requirements
 
