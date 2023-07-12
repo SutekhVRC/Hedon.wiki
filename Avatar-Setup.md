@@ -48,7 +48,7 @@ The constant system is great for when you just want to activate a toy to whateve
 7. Using AV3 Manager, copy the parameters from `VibeCheck_Constant_Parameters` into your avatar's parameters.
 8. Make a new sub menu in your expressions menu on your avatar. Then input the `VibeCheck_Constant_Menu` into it.
 9. Put the `vibecheck/constant/out` parameter in the VibeCheck application.
-10. **IMPORTANT:** For the Constant system to function correctly you will need to disable the "Smoothing" option for every feature you want to work.
+10. **IMPORTANT:** For the Constant system to function correctly you will need to set the Mode option to "None" for every feature you want to work.
 11. Once you have uploaded the avatar make sure to click the "Refresh OSC" button in VibeCheck (In settings). Then change out and back in to your avatar.
 
 # TPS & VibeCheck
