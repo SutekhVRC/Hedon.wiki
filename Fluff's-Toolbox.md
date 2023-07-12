@@ -1,9 +1,4 @@
-## TOS
-
-When selling an asset or avatar that makes use of Fluff's Toolbox to install VibeCheck support, please credit the project.
-Credit my username and the link to VibeCheck.
-
-Sutekh - https://github.com/SutekhVRC/VibeCheck
+## [Commercial TOS](https://github.com/SutekhVRC/VibeCheck/wiki/Commercial-TOS)
 
 ## Setup
 
