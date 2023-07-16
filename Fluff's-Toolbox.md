@@ -19,7 +19,6 @@ These are entered into the VibeCheck app!
 
 - **Standalone** (Not as accurate TPS): `fluff/vrc/orifice/__dps_lightobject/Depth_In/Torso`
 </details>
-<details>
 
 <details>
 <summary>TPS Orifice(s)</summary>
@@ -29,6 +28,7 @@ These are entered into the VibeCheck app!
 - **Standalone** (Not as accurate TPS): `fluff/vrc/orifice/__tps_lightobject/Depth_In/Torso`
 </details>
 
+<details>
 <summary>Penetrator(s)</summary>
 
 - **Standalone & TPS** (recommended): `fluff/compact/penetrator/__dps_futa/depth_penetration`
