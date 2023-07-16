@@ -14,9 +14,20 @@
 
 ## After Fluff Setup
 
-1. Choose the parameter you'd like to use from Fluff's Toolbox.
+After you have uploaded your avatar with fluff's setup.
+
+1. Enable OSC in the expressions menu.
+
+![Enable OSC in VRChat](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/EnableOSCInGame.png)
+
+1. Choose the parameter you'd like to use [from Fluff's Toolbox]() and put it in the Parameter input.
+
+2. Open VibeCheck settings (Gear icon bottom left), and click the "Refresh OSC" button.
+
+3. 
 
 ## Fluff Parameters
+
 These are entered into the VibeCheck app!
 
 #### Penetration Setup Types
