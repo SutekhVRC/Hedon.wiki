@@ -26,7 +26,11 @@ After you have uploaded your avatar with fluff's setup.
 
 ![Refresh OSC configs](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/RefreshOSC.png)
 
-4. Change out and back in to your avatar, or disable then enable OSC again.
+4. Change out and back in to your avatar, or disable OSC then enable OSC again.
+
+5. If you setup fluff's vibecheck support with anatomy, make sure to set your anatomy in the VibeCheck app for your toy.
+
+![Select toy anatomy](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/AnatomyInApp.png)
 
 ## Fluff Parameters
 
