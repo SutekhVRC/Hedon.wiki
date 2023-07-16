@@ -15,11 +15,14 @@ These are entered into the VibeCheck app!
 <details>
 <summary>DPS Orifice(s)</summary>
 - Standalone & TPS (recommended): fluff/compact/orifice/__tps_lightobject/depth_penetration
+
 - Standalone(Not as accurate TPS): fluff/vrc/orifice/__tps_lightobject/Depth_In/Torso
 </details>
 <details>
 <summary>DPS Penetrator(s)</summary>
 - Standalone & TPS (recommended): fluff/compact/penetrator/__dps_futa/depth_penetration
+
 - Standalone(Not as accurate TPS): fluff/vrc/penetrator/__dps_futa/RootRoot
+
 - TPS Only: fluff/tps/penetrator/__dps_futa/internal/RootRoot
 </details>
