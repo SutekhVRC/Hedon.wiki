@@ -8,4 +8,18 @@
 2. Connect with [Bluetooth LE adapter](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys#bluetooth) or the [Lovense Connect app](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys#lovense-connect) on your smartphone or PC.
 3. [Download](https://github.com/SutekhVRC/VibeCheck/releases/latest) / Install VibeCheck.
 4. Follow the basic app setup [here](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-App-Setup).
- 
+
+## Fluff Parameters
+These are entered into the VibeCheck app!
+#### Penetration Setup(s)
+<details>
+<summary>DPS Orifice(s)</summary>
+- Standalone & TPS (recommended): fluff/compact/orifice/__tps_lightobject/depth_penetration
+- Standalone(Not as accurate TPS): fluff/vrc/orifice/__tps_lightobject/Depth_In/Torso
+</details>
+<details>
+<summary>DPS Penetrator(s)</summary>
+- Standalone & TPS (recommended): fluff/compact/penetrator/__dps_futa/depth_penetration
+- Standalone(Not as accurate TPS): fluff/vrc/penetrator/__dps_futa/RootRoot
+- TPS Only: fluff/tps/penetrator/__dps_futa/internal/RootRoot
+</details>
