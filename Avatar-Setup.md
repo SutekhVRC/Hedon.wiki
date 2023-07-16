@@ -53,6 +53,7 @@ The constant system is great for when you just want to activate a toy to whateve
 
 # TPS & VibeCheck
 
+I highly recommend using Fluff's Toolbox to setup TPS for VibeCheck!
 Using TPS with VibeCheck is as easy as setting the float parameters driven by TPS in your toy OSC parameters in the VibeCheck app.
 
 ## TPS **Orifice** with VibeCheck
