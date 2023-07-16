@@ -20,7 +20,7 @@ After you have uploaded your avatar with fluff's setup.
 
 ![Enable OSC in VRChat](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/EnableOSCInGame.png)
 
-2. Choose the parameter you'd like to use [from Fluff's Toolbox](https://github.com/SutekhVRC/VibeCheck/wiki/Fluff's-Toolbox#fluff-parameters) and put it in the Parameter input.
+2. Choose the parameter you'd like to use [from Fluff's Toolbox](https://github.com/SutekhVRC/VibeCheck/wiki/Fluff's-Toolbox#fluff-parameters) and put it in your toy feature's Parameter inputs.
 
 3. Open VibeCheck settings (Gear icon bottom left), and click the "Refresh OSC" button.
 
