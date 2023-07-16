@@ -11,6 +11,7 @@
 
 ## Fluff Parameters
 These are entered into the VibeCheck app!
+
 #### Penetration Setup(s)
 <details>
 <summary>DPS Orifice(s)</summary>
