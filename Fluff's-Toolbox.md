@@ -14,8 +14,7 @@
 
 ## After Fluff Setup
 
-1. Setup TPS/DPS with VibeCheck support using [Fluff's Toolbox](https://fluffs.gumroad.com/l/flufftoolbox).
-5. Choose the parameter you'd like to use from Fluff's Toolbox.
+1. Choose the parameter you'd like to use from Fluff's Toolbox.
 
 ## Fluff Parameters
 These are entered into the VibeCheck app!
