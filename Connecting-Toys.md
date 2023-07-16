@@ -1,5 +1,8 @@
 # Bluetooth
 
+**I RECOMMEND READING BPIO's HARDWARE DOC**
+[ButtplugIO's Bluetooth hardware documentation](https://how.do.i.get.buttplug.in/hardware/bluetooth.html#what-type-of-bluetooth-dongle-should-i-use)
+
 ## Requirements
 
 - Bluetooth LE (Onboard, PCI, USB adapter)
