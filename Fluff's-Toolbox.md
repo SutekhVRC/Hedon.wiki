@@ -16,17 +16,17 @@
 
 After you have uploaded your avatar with fluff's setup.
 
-1. Enable OSC in the expressions menu.
+1. Enable OSC in the expressions menu (Options > OSC > Enabled).
 
 ![Enable OSC in VRChat](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/EnableOSCInGame.png)
 
-1. Choose the parameter you'd like to use [from Fluff's Toolbox](https://github.com/SutekhVRC/VibeCheck/wiki/Fluff's-Toolbox#fluff-parameters) and put it in the Parameter input.
+2. Choose the parameter you'd like to use [from Fluff's Toolbox](https://github.com/SutekhVRC/VibeCheck/wiki/Fluff's-Toolbox#fluff-parameters) and put it in the Parameter input.
 
-2. Open VibeCheck settings (Gear icon bottom left), and click the "Refresh OSC" button.
+3. Open VibeCheck settings (Gear icon bottom left), and click the "Refresh OSC" button.
 
 ![Refresh OSC configs](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/RefreshOSC.png)
 
-3. Change out and back in to your avatar, or disable then enable OSC again.
+4. Change out and back in to your avatar, or disable then enable OSC again.
 
 ## Fluff Parameters
 
