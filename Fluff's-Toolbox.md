@@ -34,6 +34,7 @@ After you have uploaded your avatar with fluff's setup.
 
 ## Fluff Parameters
 
+**Parameters can be found on the generate page of fluff's tool.**
 These are entered into the VibeCheck app!
 
 #### Penetration Setup Types
