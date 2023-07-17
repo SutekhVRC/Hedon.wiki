@@ -60,7 +60,7 @@ The Lovense Connect API can be finnicky at times. I recommend using VibeCheck's 
 
 ## Requirements
 
-- [Lovense USB Bluetooth Adapter](https://www.lovense.com/bluetooth-adapter)
+- [Lovense USB Bluetooth Adapter](https://www.lovense.com/bluetooth-adapter) (Only for PC)
 - Download Lovense Connect for phone or desktop.
 - Connect toys to Lovense Connect
 - Start VibeCheck (Sometimes you may need to wait like 10 - 20 seconds if the Lovense API is being slow)
