@@ -8,7 +8,7 @@
 
 3. [Download](https://github.com/SutekhVRC/VibeCheck/releases/latest) / Install VibeCheck.
 
-4. Test Toy connection with the simulate toggle!
+4. Turn toy on and press the "Look for toys" button. Test toy connection with the simulate toggle!
 
 ![Test toy connection with simulate.](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/ToySimulate.png)
 
