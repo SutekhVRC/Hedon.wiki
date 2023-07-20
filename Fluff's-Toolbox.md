@@ -4,9 +4,10 @@
 
 1. Be sure you have a BPIO compatible toy. [Check here](https://iostindex.com/?filter0ButtplugSupport=4)
 
-2. Connect with [Bluetooth LE adapter](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys#bluetooth) or the [Lovense Connect app](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys#lovense-connect) on your smartphone or PC.
+2. [Download](https://github.com/SutekhVRC/VibeCheck/releases/latest) / Install VibeCheck.
 
-3. [Download](https://github.com/SutekhVRC/VibeCheck/releases/latest) / Install VibeCheck.
+3. Connect with [Bluetooth LE adapter](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys#bluetooth) or the [Lovense Connect app](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys#lovense-connect) on your smartphone or PC.
+
 
 4. Turn toy on and press the "Look for toys" button. Test toy connection with the simulate toggle!
 
