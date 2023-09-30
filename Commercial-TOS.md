@@ -1,6 +1,6 @@
 ## Required
 
-- Do not bundle the vibecheck installer with the avatar, instead link to the github for installation.
+- Do not include the VibeCheck installer with the avatar, instead link to the Github for installation.
 
 ## Appreciated (Not required)
 
