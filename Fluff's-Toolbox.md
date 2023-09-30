@@ -23,6 +23,8 @@ After you have uploaded your avatar with fluff's setup.
 
 2. Choose the parameter you'd like to use [from Fluff's Toolbox](https://github.com/SutekhVRC/VibeCheck/wiki/Fluff's-Toolbox#fluff-parameters) and put it in your toy feature's Parameter inputs.
 
+![Input Fluff parameter](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/param_input_fluff.png)
+
 3. Open VibeCheck settings (Gear icon bottom left), and click the "Refresh OSC" button.
 
 ![Refresh OSC configs](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/RefreshOSC.png)
