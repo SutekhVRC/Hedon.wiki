@@ -17,11 +17,11 @@ If you want to make your own system for VibeCheck the only requirement is just t
 
 ## TPS
 
-The VibeCheck TPS implementation is equivalent to the old way to use TPS it is just automatically handled in the TPS input processor now. This may be changed in the future.
+The VibeCheck TPS implementation is equivalent to the old way to use [TPS](https://www.poiyomi.com/TPS/wizard) it is just automatically handled in the [TPS](https://www.poiyomi.com/TPS/wizard) input processor now. This may be changed in the future.
 
 ## SPS
 
-The VibeCheck SPS implementation for the most part, follows the SPS creator's haptics app [OGB](https://osc.toys/)'s algorithm.
+The VibeCheck SPS implementation for the most part, follows the [SPS](https://vrcfury.com/sps/) creator's haptics app [OGB](https://osc.toys/)'s algorithm.
 
 ## ?PS
 
