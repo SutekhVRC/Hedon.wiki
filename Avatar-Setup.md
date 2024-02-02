@@ -7,12 +7,6 @@ VibeCheck isn't attached to any unity prefabs/setups. You can use VibeCheck with
 - VibeCheck reads Float & Boolean parameters. 
 - If you add a parameter to an avatar remember to refresh the OSC config. Use the `Refresh OSC` button in the VibeCheck settings. The button in game never works for me.
 
-**When adding a prefab remember to refresh your avatar's OSC config!**
-
-## Custom setup
-
-If you want to make your own system for VibeCheck the only requirement is just that VibeCheck receives only float parameters for the toy motor parameters.
-
 # Supported Penetration Systems
 
 ## TPS
