@@ -7,13 +7,7 @@ VibeCheck isn't attached to any unity prefabs/setups. You can use VibeCheck with
 - VibeCheck reads Float & Boolean parameters. 
 - If you add a parameter to an avatar remember to refresh the OSC config. I do this by deleting the OSC configuration files for my avatars and then changing out and back in to my avatar. The button in game never works for me.
 
-# Premade Prefabs
-
 **When adding a prefab remember to refresh your avatar's OSC config!**
-
-I have created some prefabs to make setup a bit more simple, if you don't want to setup your avatar completely yourself.
-
-- [Simple Contact Receiver](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup#simple-contact-receiver-simple)
 
 ## Custom setup
 
