@@ -21,18 +21,15 @@ If you want to make your own system for VibeCheck the only requirement is just t
 
 # Supported Penetration Systems
 
-I highly recommend using Fluff's Toolbox to setup TPS for VibeCheck!
+## TPS
 
-Using TPS with VibeCheck is as easy as setting the float parameters driven by TPS in your toy OSC parameters in the VibeCheck app.
+The VibeCheck TPS implementation is equivalent to the old way to use TPS it is just automatically handled in the TPS input processor now. This may be changed in the future.
 
-## TPS **Orifice** with VibeCheck
+## SPS
 
-Use the 'TPS_Internal/Orf/0/Depth_In' orifice parameter created by the TPS wizard.
+The VibeCheck SPS implementation for the most part, follows the SPS creator's haptics app [OGB](https://osc.toys/)'s algorithm.
 
-![TPS Orifice](https://github.com/SutekhVRC/VibeCheck/raw/main/docs/VC_TPS_Orifice_Parameter.png)
+## ?PS
 
-## TPS **Penetrator** with VibeCheck
+We want to add more penetration systems! If you are making one or know of one you want added let us know in the Discord, or file an issue on the github page!
 
-Use the 'TPS_Internal/Pen/0/RootRoot' penetrator parameter created by the TPS wizard.
-
-![TPS Penetrator](https://github.com/SutekhVRC/VibeCheck/raw/main/docs/VC_TPS_Penetrator_Parameter.png)
