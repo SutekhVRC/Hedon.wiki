@@ -42,7 +42,7 @@ The OSC parameter to control the feature. This parameter must be a float.
 <details>
 <summary>Mode</summary>
 
-The float value processing mode. There are three modes: `None, Smooth, Rate`.
+The processing mode. Input processors and parameters can each have an assigned mode processor. At the moment each toy's feature only has one "mode level" value that can be set, which applies to the whole feature. For example if you have two parameters assigned to a feature and they are both using smooth mode, they will both use the same smoothing level.
 
 - `None`: Set the motor to the input value directly.
 - `Smooth`: Queue the set amount of values and then set the toy motor to the average of them. (Recommend 2 for the smoothing value)
