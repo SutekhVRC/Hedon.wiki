@@ -33,6 +33,18 @@ Enable or disable the specific feature.
 </details>
 
 <details>
+<summary>Processor</summary>
+
+The toy feature's specified input processor. These are usually going to be "systems" created for VRChat avatars. The left drop down is for choosing the input processor, the right drop down is for the associated processing mode for the input processor. For example if you use the TPS input processor (Left) mode and select Smooth for the mode processor (Right) the motor's level will be a smoothed TPS input.
+
+Supported Input Processors
+- `None`: Do not use an input processor.
+- `TPS`: Process TPS parameters.
+- `SPS`: Process SPS parameters. (The VibeCheck SPS implementation is based on the creator of SPS's app OGB's algorithm).
+
+</details>
+
+<details>
 <summary>Parameter</summary>
 
 The OSC parameter to control the feature. This parameter must be a float.
