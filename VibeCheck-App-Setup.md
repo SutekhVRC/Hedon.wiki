@@ -6,7 +6,7 @@
 
 ![Scan for toys](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/ScanButton.png)
 
-5. Once your toy(s) are connected, configure them to use the parameters you want them to listen for (Floats only).
+5. Once your toy(s) are connected, configure them to use the parameters you want them to listen for (Floats and Booleans only).
 
 ![Toy Config](https://github.com/SutekhVRC/VibeCheck/raw/main/docs/Toy_config.png)
 
