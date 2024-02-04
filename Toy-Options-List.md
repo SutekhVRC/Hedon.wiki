@@ -47,7 +47,7 @@ Supported Input Processors
 <details>
 <summary>Parameters</summary>
 
-The OSC parameter to control the feature. This parameter can be of type float or of type boolean.
+The OSC parameter to control the feature. This parameter can be of type float or of type boolean. You can add as many parameters as you'd like, but be aware adding too many (untested what "too many" is, and depends on your hardware) could result in performance issues and lag. The toy feature's motor level will be set to the latest parameter input from any of the added parameters (There is no parameter priority or order).
 
 </details>
 
