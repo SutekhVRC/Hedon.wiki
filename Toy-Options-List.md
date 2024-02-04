@@ -40,7 +40,7 @@ The toy feature's specified input processor. These are usually going to be "syst
 Supported Input Processors
 - `None`: Do not use an input processor.
 - `TPS`: Process [TPS](https://www.poiyomi.com/TPS/wizard) parameters.
-- `SPS`: Process SPS parameters. (The VibeCheck SPS implementation is based on the creator of SPS's app OGB's algorithm).
+- `SPS`: Process [SPS](https://vrcfury.com/sps/) parameters. (The VibeCheck SPS implementation is based on the creator of SPS's app OGB's algorithm).
 
 </details>
 
