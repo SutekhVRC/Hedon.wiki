@@ -65,5 +65,5 @@
 ## OSC
 
   - VibeCheck can be configured so that each feature/motor of a toy is assigned to different OSC addresses.
-  - VibeCheck only reads Float parameters for toy input.
+  - VibeCheck reads Float and Boolean parameters for toy input.
   - If you add a parameter to an avatar remember to refresh the OSC config. Click the `Refresh OSC` button in the settings menu.
