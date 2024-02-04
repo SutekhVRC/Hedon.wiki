@@ -1,6 +1,6 @@
 # VibeCheck OSC API
 
-VibeCheck features an OSC API that listens while the app is enabled. At the moment the API is early in dev and has only two endpoints.
+VibeCheck features an OSC API that listens while the app is enabled. At the moment the API is early in development and has only three endpoints.
 To use the API, the parameter on your avatar must be a synced parameter.
 
 Synced parameters include:
