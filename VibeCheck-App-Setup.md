@@ -10,7 +10,7 @@
 
 ![Toy Config](https://github.com/SutekhVRC/VibeCheck/raw/main/docs/Toy_config.png)
 
-6. Once your toy is configured/saved press the enable switch in the bottom left to start using VibeCheck with VRChat.
+6. Once your toy is configured/saved press the enable switch in the bottom left to start using VibeCheck with VRChat. (Already be enabled if you pressed scan)
 
 ![Enable OSC](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/EnableButton.png)
 
