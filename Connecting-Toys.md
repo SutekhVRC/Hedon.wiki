@@ -43,11 +43,18 @@
 
 The Lovense Connect API can be finnicky at times. I recommend using VibeCheck's `Lovense Connect Override` option in the settings menu.
 
+## Requirements
+
+- [Lovense USB Bluetooth Adapter](https://www.lovense.com/bluetooth-adapter) (Only for PC)
+- Download Lovense Connect for phone or desktop.
+- Connect toys to Lovense Connect
+- Start VibeCheck (If you are not using the Lovense Connect Override feature, sometimes you may need to wait like 10 - 20 seconds if the Lovense API is being slow)
+
 ## How To: Lovense Connect Override
 
 ### Desktop
 1. Enable by clicking the checkbox.
-2. If using the Lovense Connect app for PC you can just leave the default IP address `127.0.0.1`.
+2. If using the Lovense Connect app for PC you can just leave the default IP address `127.0.0.1`. If using your phone then use your phone's LAN IP address.
 3. Press scan and VibeCheck should find your toys from Lovense Connect.
 
 ### Smartphone
@@ -56,13 +63,6 @@ The Lovense Connect API can be finnicky at times. I recommend using VibeCheck's 
 3. Click the shield in the top right or use your phone's wifi settings to get your phone's LAN IP.
 4. The smartphone must be on the same LAN as your PC running VibeCheck. Then input the smartphone's LAN IP address.
 5. Press scan and VibeCheck should find your toys from Lovense Connect.
-
-## Requirements
-
-- [Lovense USB Bluetooth Adapter](https://www.lovense.com/bluetooth-adapter) (Only for PC)
-- Download Lovense Connect for phone or desktop.
-- Connect toys to Lovense Connect
-- Start VibeCheck (If you are not using the Lovense Connect Override feature, sometimes you may need to wait like 10 - 20 seconds if the Lovense API is being slow)
 
 ## Getting Connected
 
