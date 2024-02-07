@@ -93,7 +93,7 @@ You want to find a good balance ;)
 <details>
 <summary>Constant Level</summary>
 Set the constant feature's level.
-For example if the constant level is set to 0.65, then when it is **active (Input float 0.5 or above OR Input Boolean is true)** it will set the motor speed to 65%.
+For example if the constant level is set to 0.65, then when it is active (Input float 0.5 or above OR Input Boolean is true) it will set the motor speed to 65%.
 
 **This feature will only show when a processor has Constant mode assigned.**
 
