@@ -74,6 +74,32 @@ Set the requested linear position movement speed in milliseconds.
 </details>
 
 <details>
+<summary>Smooth Level</summary>
+Set the smoothing queue size.
+
+**This feature will only show when a processor has Smooth mode assigned.**
+
+</details>
+
+<details>
+<summary>Rate Level</summary>
+Set the declination rate. Higher number means higher declination rate (Motor speed down faster).
+You want to find a good balance ;) 
+
+**This feature will only show when a processor has Rate mode assigned.**
+
+</details>
+
+<details>
+<summary>Constant Level</summary>
+Set the constant feature's level.
+For example if the constant level is set to 0.65, then when it is **active (Input float 0.5 or above OR Input Boolean is true)** it will set the motor speed to 65%.
+
+**This feature will only show when a processor has Constant mode assigned.**
+
+</details>
+
+<details>
 <summary>Flip Input</summary>
 
 This toggle flips float inputs after processing. This is helpful for toys that use a flipped motor input (0 == 100% && 100 == 0%).
