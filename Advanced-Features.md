@@ -81,7 +81,7 @@ Wrist
 
 This endpoint sends the battery of the specified toy to VRChat as an avatar parameter.
 
-This endpoint can be copied from an online toy by clicking the clipboard icon. The toy name will be lowercase and spaces will be underscores. The address will have a "duplicate id" that will increment when multiple of the same toy is connected, this allows multiple toy data when using two or more of the same toy. Keep the duplicate id in mind when adding the copied parameter to your avatar!
+This endpoint can be copied from a connected toy by clicking the clipboard icon. The toy name will be lowercase and spaces will be underscores. The address will have a "duplicate id" that will increment when multiple of the same toy is connected, this allows multiple toy data when using two or more of the same toy. Keep the duplicate id in mind when adding the copied parameter to your avatar!
 
 ##### Parameters
 
