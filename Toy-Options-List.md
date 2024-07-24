@@ -58,7 +58,7 @@ The processing mode. Input processors and parameters can each have an assigned m
 
 Supported Mode Processors
 
-- `None`: Set the motor to the input value directly.
+- `Raw`: Set the motor to the input value directly.
 - `Smooth`: Queue the set amount of values and then set the toy motor to the average of them. (Recommend 2 for the smoothing value)
 - `Rate`: The faster the float input moves the higher the value to the toy motor. The lower the number the more sensitive the rate mode is to movement, the higher the number the less sensitive it is to movement.
 - `Constant`: Set the feature motor to the constant level specified by the user. Constant mode is ideal to use with **Boolean** parameters. If the boolean is true it will set the motor speed to the specified constant level, if it is false it will stop the motor. Constant mode does work with float inputs as well. If the float is 0.5 or above it will set the motor speed to the specified constant level. If it is below 0.5 it will stop the motor.
