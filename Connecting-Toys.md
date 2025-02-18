@@ -18,15 +18,6 @@
 - If using a bluetooth adapter make sure to disable your onboard bluetooth device in device manager if you have one.
 - Start VibeCheck!
 
-## Pros
-
-- Faster response time. Basically instant response.
-- Supports many different toys.
-
-## Cons
-
-- Can be less stable than Lovense Connect if the Bluetooth LE adapter in use isn't very strong.
-
 ## Common Bluetooth Issues
 
 - Your Bluetooth adapter may just be really weak (Feel free to ask for Bluetooth adapter recommendations)
