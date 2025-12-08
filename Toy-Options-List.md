@@ -23,6 +23,12 @@ Assign the anatomy tag to the specific toy. This is helpful for users or prefabs
 
 </details>
 
+<details>
+<summary>Toy Update Rate</summary>
+
+Set the bluetooth radio update rate. 20 hertz is the default, many toys only handle around 20 hertz. Higher values may improve responsiveness regardless. However higher values will contribute to toy instability and use more battery.
+</details>
+
 ### Toy Feature Options
 
 <details>
