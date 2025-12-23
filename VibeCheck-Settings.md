@@ -5,9 +5,6 @@ This is the host:port you wish to have VibeCheck bind its OSC listener port to.
 ## OSC Remote
 This is the host:port you wish to have VibeCheck send its OSC data to (VRChat).
 
-## Lovense Connect Override
-An option for overriding the Lovense Connect host. This helps for a more reliable connection to the Lovense Connect app on your phone or PC. (Bypasses the Lovense Connect Punch-through API)
-
 ## Scan On Disconnect
 If a toy disconnects, the app will auto scan for 10 seconds to try and reconnect.
 
