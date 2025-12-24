@@ -16,6 +16,12 @@ The VibeCheck TPS implementation is equivalent to the old way to use [TPS](https
 
 The VibeCheck SPS implementation for the most part, follows the [SPS](https://vrcfury.com/sps/) creator's haptics app [OGB](https://osc.toys/)'s algorithm.
 
+#### SPS Input Filter
+
+- No filter tags will disable filtering
+- One or more filter tags will enable filtering
+- SPS filters check if the filter tag is in the OSC parameter for the SPS system. If there is a match then it will be allowed.
+
 ### ?PS
 
 We want to add more penetration systems! If you are making one or know of one you want added let us know in the Discord, or file an issue on the github page!
