@@ -12,6 +12,10 @@ VibeCheck isn't attached to any unity prefabs/setups. You can use VibeCheck with
 
 The VibeCheck TPS implementation is equivalent to the old way to use [TPS](https://www.poiyomi.com/TPS/wizard) it is just automatically handled in the [TPS](https://www.poiyomi.com/TPS/wizard) input processor now. This may be changed in the future.
 
+#### TPS Input Filter
+
+- Not yet implemented
+
 ### SPS
 
 The VibeCheck SPS implementation for the most part, follows the [SPS](https://vrcfury.com/sps/) creator's haptics app [OGB](https://osc.toys/)'s algorithm.
