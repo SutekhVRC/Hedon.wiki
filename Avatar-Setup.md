@@ -4,7 +4,7 @@ VibeCheck isn't attached to any unity prefabs/setups. You can use VibeCheck with
 
 - VibeCheck can be configured so that each feature/motor of a toy can be assigned to different/multiple OSC addresses.
 - VibeCheck toy input reads Float & Boolean parameters. 
-- If you add a parameter to an avatar remember to refresh the OSC config. Use the `Refresh OSC` button in the VibeCheck settings. The button in game never works for me.
+- If you add a parameter to an avatar remember to refresh the OSC config.
 
 ## Supported Penetration Systems
 
