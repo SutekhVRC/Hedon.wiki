@@ -2,7 +2,7 @@
 1. Run VibeCheck.
 2. If VibeCheck is your only OSC app that receives data from VRChat, skip step 3.
 3. If you are using multiple OSC apps that **Receive** data from VRChat consider using my OSC router app: [VOR](https://github.com/SutekhVRC/VOR/releases/latest). Then go to the 'Settings' tab and setup VibeCheck's OSC bind host/port to listen on.
-4. [Setup connection](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys) for Bluetooth or Lovense Connect, and turn on your toy(s). Then press the "Look for toys" button to scan.
+4. [Setup connection](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys) for Bluetooth and turn on your toy(s). Then press the "Look for toys" button to scan.
 
 ![Scan for toys](https://github.com/SutekhVRC/VibeCheck/blob/main/docs/ScanButton.png)
 
