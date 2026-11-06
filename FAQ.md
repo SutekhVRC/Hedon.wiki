@@ -2,36 +2,51 @@
 
 # Problems with the app
 
-- App instantly closes/crashes when starting the app.
-  - You either have no WebView2 runtime installed OR your WebView2 runtime install is broken. [Install WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section) or if it is showing up in your program list in control panel as installed, try clicking repair on it.
+- **App instantly closes/crashes when starting (Windows).**
+  - You either have no WebView2 runtime installed OR your WebView2 runtime install is broken. [Install WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section), or if it shows up as installed in your program list in Control Panel, try clicking Repair on it.
 
-- App fails to bind or seems to not receive any OSC data.
+- **App fails to bind or seems to not receive any OSC data.**
   - Make sure you don't have two instances of VibeCheck open at the same time!
-  - You may have multiple OSC apps binding to the same ports. If that is the case and both apps must receive from VRChat you should use VOR to route VRChat data to both apps!
+  - You may have multiple OSC apps binding to the same ports. If that is the case and both apps must receive from VRChat, use [VOR](https://github.com/SutekhVRC/VOR/releases/latest) to route VRChat data to both apps, and set VibeCheck's OSC Bind address in **Settings > Connection**.
+
+- **Pressing "Look for toys" only shows "Turn on VibeCheck first".**
+  - VibeCheck needs to be on before it can scan. Turn it on with the On/Off switch at the top of the sidebar, or switch on **Turn on when scanning** in Settings to have the scan button do it for you.
+
+- **I can't find Idle Speed, Flip Input or the mode levels for a feature.**
+  - They are in the **Advanced** section of the feature's settings; click **Advanced** to expand it. To keep it open by default, switch on **Expand advanced feature options** in Settings.
+
+- **I can't find OSC Data, Anatomy or Update Rate for a toy.**
+  - Press **Toy settings** in the toy page's header. To show them by default, switch on **Open toy settings by default** in Settings.
+
+- **The Test button is greyed out.**
+  - Testing only works for a connected toy whose feature has **Idle Speed** set to 0. Hover the button to see which applies.
+
+- **The sidebar is just a column of icons.**
+  - It is collapsed. Click the logo tile at the top to expand it.
 
 # Connection issues
 
 ## Common Bluetooth Issues
-  - Your Bluetooth adapter may just be really weak (Feel free to ask for Bluetooth adapter recommendations)
-  - Make sure your Bluetooth adapter/dongle supports LE
-  - If your computer has an onboard bluetooth interface, make sure it is disabled if you are using another bluetooth interface (USB Bluetooth dongle).
-  - Windows updates will sometimes re-enable previously disabled devices. So if you disabled your onboard bluetooth before and are having issues where toys will disconnect you may need to re-disable your onboard bluetooth.
-  - Windows only supports the use of 1 generic bluetooth interface at a time.
+  - Your Bluetooth adapter may just be really weak. (Feel free to ask for Bluetooth adapter recommendations.)
+  - Make sure your Bluetooth adapter/dongle supports LE.
+  - If your computer has an onboard Bluetooth interface, make sure it is disabled if you are using another Bluetooth interface (USB Bluetooth dongle).
+  - Windows updates will sometimes re-enable previously disabled devices. So if you disabled your onboard Bluetooth before and are having issues where toys disconnect, you may need to re-disable your onboard Bluetooth.
+  - Windows only supports the use of 1 generic Bluetooth interface at a time.
 
 # How to connect
 
 ## Bluetooth
-  - The bluetooth interface you are using must support LE.
+  - The Bluetooth interface you are using must support LE.
   - I recommend using an adapter that can handle more than one device and has a **strong/long-range** connection.
-  - Make sure bluetooth is enabled.
-  - If using a bluetooth adapter make sure to disable your onboard bluetooth device in device manager if you have one.
-  - Plug in the bluetooth adapter.
-  - Start VibeCheck!
+  - Make sure Bluetooth is enabled.
+  - If using a Bluetooth adapter, make sure to disable your onboard Bluetooth device in Device Manager if you have one.
+  - Plug in the Bluetooth adapter.
+  - Start VibeCheck, turn it on, and press **Look for toys**. See [Connecting Toys](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys).
 
 # Avatar Configuration
 
 ## OSC
 
-  - VibeCheck can be configured so that each feature/motor of a toy is assigned to different OSC addresses.
-  - VibeCheck reads Float and Boolean parameters for toy input.
-  - If you add a parameter to an avatar remember to refresh the OSC config. Click the `Refresh OSC` button in the settings menu.
+  - Each feature/motor of a toy can be assigned to different OSC parameters.
+  - VibeCheck reads float and boolean parameters for toy input.
+  - If you add a parameter to an avatar, remember to refresh VRChat's OSC config: **Settings > Troubleshooting > Reset VRChat OSC configs**, then reload your avatar.

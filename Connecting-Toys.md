@@ -5,24 +5,37 @@
 
 ## Requirements
 
-- Bluetooth LE (Onboard / PCI / USB adapter)
+- Bluetooth LE (onboard / PCI / USB adapter)
 - I recommend using an adapter that can handle more than one device and has a **strong/long-range** connection.
-- If you are using an adapter, be sure any onboard generic bluetooth interfaces are disabled.
+- If you are using an adapter, be sure any onboard generic Bluetooth interfaces are disabled.
 
 ## Getting Connected
 
-- The bluetooth interface you are using must support LE.
-- I recommend using an adapter that can handle more than one device and has a **strong/long-range** connection.
-- Plug in the bluetooth adapter.
-- Make sure bluetooth is enabled.
-- If using a bluetooth adapter make sure to disable your onboard bluetooth device in device manager if you have one.
+- The Bluetooth interface you are using must support LE.
+- Plug in the Bluetooth adapter.
+- Make sure Bluetooth is enabled.
+- If using a Bluetooth adapter, make sure to disable your onboard Bluetooth device in Device Manager if you have one.
 - Start VibeCheck!
+
+## Finding your toys in VibeCheck
+
+1. Turn your toy on.
+2. Turn VibeCheck on with the **On/Off** switch at the top of the sidebar.
+3. Press **Look for toys** in the sidebar's **Toys** section. (When no toys are online, the same button is in step 2 of the checklist on the home screen.)
+4. VibeCheck scans for 10 seconds; a bar under the button shows the time left. Press the button again to stop early. Found toys appear under **Connected**.
+
+Notes:
+
+- VibeCheck must be on before it can scan. If it is off, pressing the button shows a reminder instead. To have the button turn VibeCheck on for you, switch on **Turn on when scanning** in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings).
+- With **Scan On Disconnect** on (in Settings), VibeCheck scans automatically when a toy disconnects, to try to reconnect it.
+- Toys you have connected before stay in the sidebar under **Saved** while they are offline, with their settings kept.
+- The scan button's wording changes with the [theme](https://github.com/SutekhVRC/VibeCheck/wiki/Themes) (for example "Scan for toys" or "SCAN").
 
 ## Common Bluetooth Issues
 
-- Your Bluetooth adapter may just be really weak (Feel free to ask for Bluetooth adapter recommendations)
-- Make sure your Bluetooth adapter/dongle supports LE
-- If your computer has an onboard bluetooth interface, make sure it is disabled if you are using another bluetooth interface (USB Bluetooth dongle).
-- [Motherboard integrated bluetooth radios interfering](https://kb.plugable.com/bluetooth-adapter/your-computer-has-had-a-different-bluetooth-adapter-previously-or-has-a-built-in-adapter)
-- Windows only supports the use of 1 generic bluetooth interface at a time.
+- Your Bluetooth adapter may just be really weak. (Feel free to ask for Bluetooth adapter recommendations.)
+- Make sure your Bluetooth adapter/dongle supports LE.
+- If your computer has an onboard Bluetooth interface, make sure it is disabled if you are using another Bluetooth interface (USB Bluetooth dongle).
+- [Motherboard integrated Bluetooth radios interfering](https://kb.plugable.com/bluetooth-adapter/your-computer-has-had-a-different-bluetooth-adapter-previously-or-has-a-built-in-adapter)
+- Windows only supports the use of 1 generic Bluetooth interface at a time.
 - [Windows OS only supports the use of 1 Bluetooth radio](https://docs.microsoft.com/en-us/windows-hardware/drivers/bluetooth/bluetooth-faq#how-many-bluetooth-radios-can-windows-support)
