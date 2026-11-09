@@ -1,52 +1,47 @@
 # VibeCheck Settings
 
-Open Settings from the **Settings** button at the bottom of the sidebar. Settings are grouped into sections, and most save as soon as you change them.
+Press **Settings** at the bottom of the sidebar. Almost everything here saves the moment you change it.
 
-<!-- Screenshot needed: the Settings page showing the Connection, General and Theme sections. -->
+![Settings page](images/settings.png)
 
 ## Connection
 
-### OSC Bind
-The host:port VibeCheck listens on for OSC data from VRChat. Default: `127.0.0.1:9001`.
+Where VibeCheck listens and talks over OSC. If you haven't changed VRChat's OSC ports, leave these alone.
 
-### OSC Remote
-The host:port VibeCheck sends its OSC data to (VRChat). Default: `127.0.0.1:9000`.
+| Setting | What it is | Default |
+|---|---|---|
+| **OSC Bind** | Where VibeCheck listens for data from VRChat | `127.0.0.1:9001` |
+| **OSC Remote** | Where VibeCheck sends data to VRChat | `127.0.0.1:9000` |
 
-After editing either address, **Apply** and **Revert** buttons appear. Applying turns VibeCheck off; turn it back on afterwards.
+Editing either one brings up **Apply** and **Revert** buttons. Applying turns VibeCheck off, so turn it back on afterwards.
 
 ## General
 
-These save instantly.
+Little quality-of-life switches.
 
-### Scan On Disconnect
-If a toy disconnects, VibeCheck automatically scans for 10 seconds to try to reconnect it.
+| Setting | When it's on |
+|---|---|
+| **Scan On Disconnect** | If a toy drops out, VibeCheck scans for 10 seconds to try to get it back |
+| **Minimize On Exit** | Closing the window sends VibeCheck to the system tray instead of quitting it |
+| **Desktop Notifications** | You get a notification when a toy connects or disconnects |
+| **Open toy settings by default** | A toy's page opens with its [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-settings) (OSC Data, Anatomy, Update Rate) already showing |
+| **Expand advanced feature options** | The **Advanced** section of the [feature settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#advanced) (Idle Speed, Flip Input, mode levels) is already open |
+| **Turn on when scanning** | Pressing the scan button also turns VibeCheck on. With it off, you need to turn VibeCheck on before you can scan. Off by default |
 
-### Minimize On Exit
-When you close VibeCheck, it goes to the system tray and keeps running in the background.
-
-### Desktop Notifications
-Show a desktop notification when a toy connects or disconnects.
-
-### Open toy settings by default
-When viewing a toy, show its [toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-options) (OSC Data, Anatomy, Update Rate) without having to press **Toy settings**.
-
-### Expand advanced feature options
-When viewing a toy, have the **Advanced** section of the [feature settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-feature-options) (Idle Speed, Flip Input, mode levels) open already.
-
-### Turn on when scanning
-Turn VibeCheck on automatically when you press the button to look for toys. When this is off, you need to turn VibeCheck on before scanning. Off by default.
-
-This setting is stored on your computer by the app's interface rather than in VibeCheck's config file.
+*Turn on when scanning* is remembered by the app window rather than VibeCheck's config file, so it won't come along if you copy your config to another computer.
 
 ## Theme
 
-Pick how VibeCheck looks. The change applies and saves instantly. See [Themes](https://github.com/SutekhVRC/VibeCheck/wiki/Themes) for the list, and for making your own.
+Pick how VibeCheck looks. See [Themes](https://github.com/SutekhVRC/VibeCheck/wiki/Themes) for what's on offer, and how to make your own.
 
 ## Troubleshooting
 
 ### Reset VRChat OSC configs
-Deletes VRChat's saved avatar OSC files so they get regenerated. Use this if avatar parameters stop working, or after adding new parameters to an avatar you have used with OSC before. Press **Reset**, then press again within a few seconds to confirm. Reload your avatar in VRChat afterwards.
+
+VRChat saves a list of each avatar's parameters the first time you use that avatar with OSC, and it doesn't always notice when the avatar changes. This button deletes those saved lists so VRChat builds fresh ones.
+
+Use it when your avatar's parameters stop reaching VibeCheck, or after you add new parameters to an avatar you've used before. Press **Reset**, then press it again within a few seconds to confirm. Reload your avatar in VRChat afterwards.
 
 ## About
 
-Shows the installed VibeCheck version. When an update is available, an **Update** button appears here; it downloads and installs the update, then restarts VibeCheck.
+Shows which version of VibeCheck you have. When there's an update, an **Update** button shows up here. Press it and VibeCheck downloads the update, installs it and restarts.

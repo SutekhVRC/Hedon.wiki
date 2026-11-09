@@ -1,105 +1,72 @@
 # VibeCheck OSC API
 
-VibeCheck has an OSC API so your avatar can control the app. The API is early in development and has a few endpoints.
-To use the API, the parameter on your avatar must be a synced parameter.
+Your avatar can control VibeCheck, not just your toys. With a few parameters you can turn VibeCheck on from your expression menu, switch groups of toys on and off, or show a toy's battery on your avatar.
 
-Synced parameters include:
-- Parameters listed in the VRCExpressionParameters script.
-- Contacts and Physbones script parameters.
+The API is still young and only has a few endpoints so far. Ideas for more are welcome in the [Discord](https://discord.gg/C8ACSGSyfq).
 
-All addresses below are avatar parameters, so the full OSC address starts with `/avatar/parameters/`. For example, `vibecheck/state` is sent as `/avatar/parameters/vibecheck/state`.
+## Before you start
 
-# Endpoints
+The parameters you use need to be **synced** parameters. That means either:
 
-## App Specific Endpoints
+- listed in your avatar's VRCExpressionParameters, or
+- driven by a Contact or PhysBone component.
 
-Turning the app on and off uses **two different parameters**: one that works while VibeCheck is off, and one that works while it is on.
+All the addresses below are avatar parameter names. On the wire they start with `/avatar/parameters/`, so `vibecheck/state` is really `/avatar/parameters/vibecheck/state`. On your avatar you just use the short name.
 
-#### Turn VibeCheck on (and look for toys)
+## At a glance
 
-<details>
- <summary><code>State</code> <code>IN</code> <code><b>vibecheck/state</b></code> </summary>
+| What it does | Parameter | Type | Direction |
+|---|---|---|---|
+| [Turn VibeCheck on and scan](#turn-vibecheck-on) | `vibecheck/state` | bool | Avatar to VibeCheck |
+| [Turn VibeCheck off](#turn-vibecheck-off) | `vibecheck/api/state` | bool | Avatar to VibeCheck |
+| [Switch toys by anatomy](#switch-toys-by-anatomy) | `vibecheck/api/anatomy/{ANATOMY}/enabled` | bool | Avatar to VibeCheck |
+| [Toy battery](#toy-battery) | `vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery` | float | VibeCheck to avatar |
 
-Set this parameter to `true` while VibeCheck is **off** to turn it on. VibeCheck also starts a 10-second scan for toys.
+## Turning VibeCheck on and off
 
-Only `true` is used; `false` does nothing. To turn VibeCheck off, use `vibecheck/api/state` below.
+On and off use **two different parameters**. That's because VibeCheck listens to different things depending on whether it's running.
 
-##### Parameters
+### Turn VibeCheck on
 
-> bool (true = turn on and scan)
+`vibecheck/state` (bool)
 
-</details>
+Set it to `true` while VibeCheck is **off**. VibeCheck turns on and scans for toys for 10 seconds.
 
-#### Turn VibeCheck off
+Setting it to `false` does nothing. To turn VibeCheck off, use the next one.
 
-<details>
- <summary><code>API State</code> <code>IN</code> <code><b>vibecheck/api/state</b></code> </summary>
+### Turn VibeCheck off
 
-Set this parameter to `false` while VibeCheck is **on** to turn it off. Any scan in progress stops.
+`vibecheck/api/state` (bool)
 
-Only `false` is used; `true` does nothing. To turn VibeCheck on, use `vibecheck/state` above.
+Set it to `false` while VibeCheck is **on**. VibeCheck turns off and stops any scan in progress.
 
-##### Parameters
+Setting it to `true` does nothing. To turn VibeCheck on, use the one above.
 
-> bool (false = turn off)
+## Switch toys by anatomy
 
-</details>
+`vibecheck/api/anatomy/{ANATOMY}/enabled` (bool)
 
-## Toy Specific Endpoints
+Turns every motor on every connected toy with that [anatomy tag](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#anatomy) on (`true`) or off (`false`). Works while VibeCheck is on.
 
-#### Enable or disable all toys that are assigned a specific anatomy tag.
+For example, `vibecheck/api/anatomy/Vagina/enabled` set to `false` turns off every toy tagged `Vagina`. Pair it with your SPS socket toggles so the toys follow whichever sockets are active.
 
-<details>
- <summary><code>Anatomy</code> <code>IN</code> <code><b>vibecheck/api/anatomy/{ANATOMY_TYPE}/enabled</b></code> </summary>
+`{ANATOMY}` can be any of these (capitals don't matter):
 
-This endpoint enables or disables every feature of all connected toys with the given anatomy tag. Set a toy's anatomy tag under [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-options). There are two states: enabled (true) and disabled (false). Works while VibeCheck is on.
-
-##### Parameters
-
-> bool (true = enable / false = disable)
-
-> ANATOMY_TYPE
-
-Anatomy address parameter types (not case-sensitive):
 ```
-Anus
-Breasts
-Buttocks
-Chest
-Clitoris
-Face
-Feet
-FootL
-FootR
-HandLeft
-HandRight
-Hands
-Labia
-Mouth
-NA
-Nipples
-Penis
-Perineum
-Testicles
-Thighs
-Vagina
-Vulva
-Wrist
+Anus        Breasts     Buttocks    Chest       Clitoris
+Face        Feet        FootL       FootR       HandLeft
+HandRight   Hands       Labia       Mouth       NA
+Nipples     Penis       Perineum    Testicles   Thighs
+Vagina      Vulva       Wrist
 ```
 
-</details>
+## Toy battery
 
-#### Send the battery life of a specific toy to VRChat as the specified avatar parameter.
+`vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery` (float, `0.0` to `1.0`)
 
-<details>
- <summary><code>OSC Data</code> <code>OUT</code> <code><b>vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery</b></code> </summary>
+VibeCheck sends the toy's battery level to your avatar, where `0.0` is empty and `1.0` is full. Turn it on per toy with **OSC Data** in [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#osc-data).
 
-VibeCheck sends the battery level of the toy to VRChat as an avatar parameter. Turn this on per toy with **OSC Data** in [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-options).
+The easy way to get the name right is to click the clipboard icon next to *OSC Data* while the toy is connected. If you're writing it by hand:
 
-While the toy is connected, click the clipboard icon next to *OSC Data* to copy the address. The toy name is lowercase with spaces replaced by underscores. The duplicate id increments when more than one of the same toy is connected (starting at 0), so you can use two or more of the same toy. Keep the duplicate id in mind when adding the copied parameter to your avatar!
-
-##### Parameters
-
-> float (battery level 0.0 - 1.0)
-
-</details>
+- `toy_name` is the toy's name in lowercase, with spaces turned into underscores.
+- `toy_duplicate_id` tells two of the same toy apart. It starts at `0`, so with only one of that toy it's always `0`. Keep it in mind if you own a matching pair.

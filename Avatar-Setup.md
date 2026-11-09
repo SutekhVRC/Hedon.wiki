@@ -4,7 +4,7 @@ VibeCheck isn't tied to any Unity prefabs/setups. You can use VibeCheck with any
 
 ## OSC
 
-- Each feature (motor) of a toy can be assigned to one or more OSC parameters. Add them on the toy's page under **Input > Parameters** (see the [Toy Options List](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-feature-options)).
+- Each feature (motor) of a toy can be assigned to one or more OSC parameters. Add them on the toy's page under **Input > Parameters** (see the [Toy Options List](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#feature-settings)).
 - VibeCheck toy input reads float and boolean parameters.
 - If you add a parameter to an avatar you have used with OSC before, refresh VRChat's OSC config: in VibeCheck go to **Settings > Troubleshooting > Reset VRChat OSC configs**, then reload your avatar.
 

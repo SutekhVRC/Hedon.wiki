@@ -1,206 +1,155 @@
 # Toy Options List
 
-Click a toy in the sidebar to open its page. At the top you will see the toy's name, whether it is connected, how many features (motors) it has, a **Toy settings** button, and its battery level.
+This is where you decide how your toy reacts to your avatar: what it listens to, how hard it goes, and how it behaves when nothing is happening. Everything saves as soon as you change it, so feel free to poke at things while the toy is running.
 
-Below that is a row of **feature tabs**, one per motor, such as *Vibrator 1* or *Rotator 1*. Each tab shows whether the feature is on and how many parameters it has. Click a tab to edit that feature's settings.
+## The toy page
 
-<!-- Screenshot needed: a toy page showing the header, the feature tabs and the feature settings box. -->
+Click a toy in the sidebar to open its page.
 
-Changes save automatically. Every slider shows its value next to it; click the number to type an exact value.
+- **The header** shows the toy's name, whether it's connected, its battery, and a **Toy settings** button.
+- **The feature tabs** sit under the header, one per motor (*Vibrator 1*, *Rotator 1* and so on). Each tab shows whether that motor is on and how many parameters drive it.
+- **The feature box** under the tabs holds all the settings for the tab you picked.
 
-### Toy Options
+![Toy page](images/toy_page.png)
 
-These apply to the whole toy. Press **Toy settings** in the toy's header to show or hide them. They can open automatically when you view a toy: switch on *Open toy settings by default* in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings).
+Every slider shows its number next to it. Click the number to type an exact value.
 
-<details>
-<summary><b>OSC Data</b></summary>
+## Quick start: get a motor reacting
 
-Enable or disable sending toy information to VRChat.
-At the moment the only information sent with this option is the toy's battery life.
-While the toy is connected, click the clipboard icon next to *OSC Data* to copy the parameter address to use on your avatar.
+1. Pick a feature tab.
+2. Under **Input > Parameters**, press **Add parameter** and type the name of an avatar parameter, for example a contact receiver called `boop`.
+3. Leave the mode on `Raw` for now.
+4. Go into VRChat and touch the contact. The toy should respond.
 
-The address is made from the toy's name and how many of that same toy are connected:
+That's all you need to get going. The rest of this page is about tuning the feel.
 
-`vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery`
+## Toy settings
 
-- `toy_name` is the name of the toy, lowercase, with spaces replaced by underscores.
-- `toy_duplicate_id` is how you use two of the same toy with different addresses. If only one of a certain toy is connected, the duplicate id is always 0. The count starts at 0.
+These apply to the whole toy rather than one motor. Press **Toy settings** in the header to show them. If you'd rather they were always open, switch on *Open toy settings by default* in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings).
 
-The value is a float from 0.0 (empty) to 1.0 (full). See [Advanced Features](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features#vibecheck-osc-api).
+### OSC Data
 
-</details>
+Sends the toy's battery level to your avatar, so you can show it in a menu or on a little HUD. Click the clipboard icon next to *OSC Data* (while the toy is connected) to copy the parameter name.
 
-<details>
-<summary><b>Anatomy</b></summary>
+It looks like this:
 
-Assign an anatomy tag to the toy. This is helpful for users or prefabs/tools that use the [VibeCheck OSC API](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features#vibecheck-osc-api) to disable/enable toys based on their anatomy tag. For example: if you have multiple DPS/TPS points that toggle on and off, you can use this tag to enable all toys tagged with `Vagina` and disable all toys with `Anus` etc.
+```
+vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery
+```
 
-</details>
+- `toy_name` is the toy's name in lowercase, with spaces turned into underscores.
+- `toy_duplicate_id` tells two of the same toy apart. It starts at `0`, so if you only have one of that toy it's always `0`.
 
-<details>
-<summary><b>Update Rate</b></summary>
+The value is a float from `0.0` (empty) to `1.0` (full). Battery is the only thing sent right now. More detail is on the [OSC API page](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features#vibecheck-osc-api).
 
-How many times per second (in hertz) VibeCheck sends Bluetooth updates to the toy, from 1 to 20 Hz. Many toys only handle around 10 to 20 updates per second. Higher values can feel more responsive, but contribute to toy instability and use more battery.
+### Anatomy
 
-Use this option to help with toys that malfunction because of too many incoming commands. For example, linearly actuating toys can become confused or overwhelmed and start glitching. To fix this, try turning the update rate down.
+A label saying where the toy goes. On its own it does nothing. It becomes useful with the [OSC API](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features#vibecheck-osc-api), which can switch every toy with a given label on or off at once. For example, an avatar with several toggleable SPS sockets could turn on everything tagged `Vagina` and turn off everything tagged `Anus` from a single menu toggle.
 
-</details>
+### Update Rate
 
-### Toy Feature Options
+How many times per second VibeCheck talks to the toy over Bluetooth, from 1 to 20 Hz. Higher feels snappier, but uses more battery, and some toys can't keep up.
 
-These apply to the selected feature (motor). The settings box has a header, then three sections: **Input**, **Output** and **Advanced**.
+If your toy stutters, freezes or acts up (linear/stroker toys are the usual suspects), turn this down. Most toys are happy somewhere around 10 to 20.
 
-#### Header
+## Feature settings
 
-<details>
-<summary><b>Enabled</b></summary>
+Each motor has its own settings. The feature box has a header, then three sections: **Input** (what drives the motor), **Output** (how strong it can get) and **Advanced** (fine tuning).
 
-Enable or disable the feature. A disabled feature ignores all input. The feature tab shows "On" or "Off" so you can see this at a glance.
+### The header
 
-</details>
+- **Enabled** turns this motor on or off. A disabled motor ignores everything.
+- **Test** runs the motor at a power you choose, so you can feel it without going into VRChat. Switch the test on, drag the slider, and it stops when you close the panel. Test is greyed out if the toy isn't connected or if **Idle Speed** is above 0. Hover over it to see which.
 
-<details>
-<summary><b>Test</b></summary>
+### Input
 
-Run the feature at a chosen power to check it works. Press **Test**, switch the test on, and set the power with the slider (or type a value). The test stops when you close the panel.
+#### Parameters
 
-Testing is only available when:
+The avatar parameters that drive this motor. Type the name after the `/avatar/parameters/` prefix that's shown in the box. Floats and booleans both work.
 
-- the toy is connected, and
-- the feature's **Idle Speed** is set to 0 (see Advanced below).
+Add as many as you like with **Add parameter**, and remove one with its X. When several parameters are active, the motor follows whichever one sent a value most recently. A handful is no problem at all; a very large number can cause lag, depending on your hardware.
 
-If it is not available, hover the greyed-out Test button to see why.
+Each parameter has its own [mode](#modes), picked from the dropdown next to it.
 
-</details>
+#### Processor
 
-#### Input
+Ready-made support for penetration systems, so you don't have to wire up the parameters yourself. Pick one under **System**, then pick a [mode](#modes) for it.
 
-What drives the feature.
+| System | Use it when |
+|---|---|
+| `None` | You only want your own parameters to drive the motor |
+| `Sps` | Your avatar uses [SPS](https://vrcfury.com/sps/). Based on the algorithm from [OGB](https://osc.toys/), made by SPS's creator |
+| `Tps` | Your avatar uses [TPS](https://www.poiyomi.com/TPS/wizard) |
 
-<details>
-<summary><b>Parameters</b></summary>
+You can use a processor and your own parameters together on the same motor.
 
-The avatar parameters that control the feature. Type the parameter name after the `/avatar/parameters/` prefix shown in the box. Parameters can be float or boolean. Use **Add parameter** to add more, and the X button to remove one.
+#### Input Filter
 
-You can add as many parameters as you like, but adding a very large number may cause performance issues and lag, depending on your hardware. The motor level is set from the latest input of any of the parameters; there is no priority or order between them.
+Narrows a processor down to specific sockets or penetrators. This is how you get "this toy reacts to my mouth, that toy reacts to everything else".
 
-Each parameter has its own **mode** dropdown (see Mode below).
+- Type a tag and press Enter to add it. Click a tag's X to remove it.
+- A parameter is used if its name *contains* any of your tags.
+- With no tags, everything from the processor is used.
 
-</details>
+If you left your SPS expression menu labels the way the SPS script made them, you can type a label exactly as it appears in the menu. Otherwise you can find the names in your avatar's controller parameters in Unity play mode. Filters currently only work with SPS.
 
-<details>
-<summary><b>Processor</b></summary>
+#### Modes
 
-The feature's input processor. These are "systems" created for VRChat avatars. It has two dropdowns:
+A mode decides how an incoming value becomes motor power. The processor and every parameter each pick their own.
 
-- **System**: the input processor.
-- **Mode**: the processing mode applied to the processor's output (see Mode below).
+| Mode | Feels like | Good for |
+|---|---|---|
+| `Raw` | The motor follows the value exactly | Most contacts and sliders |
+| `Smooth` | Like Raw, with the jitter averaged out | Values that jump around a lot |
+| `Rate` | Gets stronger the *faster* the value moves | Stroking, rubbing, anything where speed matters more than depth |
+| `Constant` | A set power while on, off otherwise | Booleans: toggles, "is touching" contacts, buttons |
 
-For example, if you choose `Tps` as the System and `Smooth` as the Mode, the motor's level will be smoothed TPS input.
+A few details worth knowing:
 
-Supported input processors:
+- **Constant** treats a boolean `true` as on. For floats, `0.5` and above counts as on.
+- **Smooth** with a level of 2 is a good place to start.
+- Each motor has one strength value per mode. If two parameters on the same motor both use Smooth, they share the same Smooth Level.
+- These strength values live under **Advanced** and only appear once something on the motor uses that mode.
 
-- `None`: Do not use an input processor.
-- `Tps`: Process [TPS](https://www.poiyomi.com/TPS/wizard) parameters.
-- `Sps`: Process [SPS](https://vrcfury.com/sps/) parameters. (The VibeCheck SPS implementation is based on the algorithm of [OGB](https://osc.toys/), the app by SPS's creator.)
+### Output
 
-</details>
+#### Range
 
-<details>
-<summary><b>Input Filter</b></summary>
+The weakest and strongest the motor will go, from 0 to 100. Anything above the top is capped, and anything weaker than the bottom (but not zero) gets bumped up to it. Lower the top if the toy is too intense, or raise the bottom so light touches still register. Drag either end, or click the numbers to type.
 
-An input filter isolates OSC parameters for the selected input processor.
+If you see an arrows icon next to the name, **Flip Input** is on.
 
-For example, with the SPS input processor, you can filter for specific sockets or penetrators. This allows one or more SPS components to be isolated to a specific toy feature. You can find filter values by checking the avatar's controller parameters in Unity play mode. If you leave the expression menu labels as generated by the SPS script, you can simply type the exact expression menu label as a filter tag.
+### Advanced
 
-- Type a tag and press Enter to add it. Click the X on a tag to remove it.
-- You may add as many filter tags as you want.
-- Filter tags match if the OSC parameter contains the tag.
-- If there are no filter tags, all parameters for the input processor are used.
+Click **Advanced** to open these. To keep it open, switch on *Expand advanced feature options* in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings).
 
-</details>
+| Setting | What it does | Range | Shows up when |
+|---|---|---|---|
+| **Idle Speed** | Power to use when no input is coming in | 0 to 100 | Always |
+| **Flip Input** | Turns float values upside down after processing | On / off | Always |
+| **Linear Speed** | How quickly to ask the toy to move, in milliseconds | 10 to 1000 | The feature is linear |
+| **Smooth Level** | How many values to average. Higher is smoother but slower to react | 1 to 20 | Something uses Smooth |
+| **Rate Level** | How quickly the motor winds down when movement stops. Higher stops sooner | 0.1 to 2 | Something uses Rate |
+| **Constant Level** | Power used in Constant mode. `0.65` means 65% | 0.01 to 1 | Something uses Constant |
 
-<details>
-<summary><b>Mode</b></summary>
+**Idle Speed** only starts after the motor has received at least one value inside its Range, so the toy won't start buzzing the moment you connect it. While it's above 0, the **Test** button is unavailable.
 
-The processing mode. The input processor and each parameter can each have their own mode. Each feature only has one value per mode, which applies to the whole feature. For example, if two parameters on a feature both use Smooth mode, they both use the same smoothing level.
+**Flip Input** is for toys that work backwards, where 0 is full power and 100 is off. If your toy does the opposite of what you expect, try this.
 
-Supported modes:
+**Linear Speed** is a request. The toy has the final say on how fast it actually moves.
 
-- `Raw`: Set the motor to the input value directly.
-- `Smooth`: Queue the set number of values and set the motor to their average. (2 is recommended for the smoothing value.)
-- `Rate`: The faster the float input moves, the higher the value sent to the motor. The lower the number, the more sensitive Rate mode is to movement; the higher the number, the less sensitive.
-- `Constant`: Set the motor to the constant level you choose. Constant mode is ideal for **boolean** parameters: if the boolean is true the motor runs at the constant level, if it is false the motor stops. It also works with floats: 0.5 or above runs the motor at the constant level, below 0.5 stops it.
+**Rate Level** takes some playing with to get right. Too low and the motor drags on after you stop, too high and it cuts out between strokes.
 
-The level for each mode is set under **Advanced**.
+## Recipes
 
-</details>
+**A boop that buzzes.** Add your contact's boolean parameter, set it to `Constant`, then pick a power with **Constant Level**.
 
-#### Output
+**A toy that follows your SPS socket.** Set **System** to `Sps`, **Mode** to `Raw` or `Smooth`, and add the socket's menu label as an **Input Filter** tag.
 
-<details>
-<summary><b>Range</b></summary>
+**Two toys, two holes.** Give each toy the `Sps` processor, and give each one a different **Input Filter** tag for its socket.
 
-The minimum and maximum motor power the feature will use, from 0 to 100. Drag either end of the slider, or click the numbers to type them.
+**A gentle background hum.** Set **Idle Speed** to something low like 5 to 10. It kicks in after the first touch and keeps going between interactions.
 
-An arrows icon next to the name means **Flip Input** is on.
+**The toy is too much.** Lower the top of **Range**. The motor still follows the input, it just caps out lower.
 
-</details>
-
-#### Advanced
-
-Click **Advanced** to expand these. To have it open automatically, switch on *Expand advanced feature options* in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings).
-
-<details>
-<summary><b>Idle Speed</b></summary>
-
-The motor power to use when no input is being sent, from 0 to 100.
-
-**Idle only activates after the feature has received at least one input value within the Range.**
-
-While Idle Speed is above 0, the feature's **Test** button is unavailable.
-
-</details>
-
-<details>
-<summary><b>Flip Input</b></summary>
-
-Flips float inputs after processing. This helps with toys that use a flipped motor input (0 == 100% and 100 == 0%).
-
-</details>
-
-<details>
-<summary><b>Linear Speed</b></summary>
-
-The requested linear position movement speed, in milliseconds (10 to 1000). The toy decides the actual speed; this is only the requested speed.
-
-**Only shown for Linear features.**
-
-</details>
-
-<details>
-<summary><b>Smooth Level</b></summary>
-
-The smoothing queue size (1 to 20).
-
-**Only shown when the processor or a parameter uses Smooth mode.**
-
-</details>
-
-<details>
-<summary><b>Rate Level</b></summary>
-
-The declination rate (0.1 to 2). A higher number means a higher declination rate (the motor slows down faster). You want to find a good balance ;)
-
-**Only shown when the processor or a parameter uses Rate mode.**
-
-</details>
-
-<details>
-<summary><b>Constant Level</b></summary>
-
-The power used in Constant mode (0.01 to 1). For example, at 0.65, when Constant mode is active (float input 0.5 or above, or boolean input true) the motor runs at 65%.
-
-**Only shown when the processor or a parameter uses Constant mode.**
-
-</details>
+**A stroker that glitches.** Lower **Update Rate** in Toy settings.

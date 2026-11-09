@@ -18,7 +18,7 @@ From top to bottom:
 
 The button next to the logo **collapses the sidebar** into a narrow bar of icons. Hover any icon to see what it is. Click the logo tile at the top of the collapsed bar to expand it again. VibeCheck remembers which you prefer.
 
-<!-- Screenshot needed: the full sidebar (expanded) with a couple of toys listed, and the collapsed icon bar next to it. -->
+![Sidebar](images/sidebar.png)
 
 ### Main panel
 
