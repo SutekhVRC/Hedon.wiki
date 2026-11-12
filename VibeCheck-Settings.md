@@ -15,6 +15,19 @@ Where VibeCheck listens and talks over OSC. If you haven't changed VRChat's OSC 
 
 Editing either one brings up **Apply** and **Revert** buttons. Applying turns VibeCheck off, so turn it back on afterwards.
 
+## Toys
+
+### Master intensity
+
+Turns every toy up or down at once, from 0 to 100%. Unlike lowering **Range**, it keeps the full range of feel, just gentler: at 60%, full power becomes 60% and half power becomes 30%.
+
+- It changes straight away, even while toys are running.
+- It also applies to the **Test** button.
+- It works the same for toys that use **Flip Input**: lower always means weaker.
+- It's remembered when you restart VibeCheck.
+
+To stop everything instead, use the [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop).
+
 ## General
 
 Little quality-of-life switches.

@@ -59,7 +59,7 @@ Each motor has its own settings. The feature box has a header, then three sectio
 ### The header
 
 - **Enabled** turns this motor on or off. A disabled motor ignores everything.
-- **Test** runs the motor at a power you choose, so you can feel it without going into VRChat. Switch the test on, drag the slider, and it stops when you close the panel. Test is greyed out if the toy isn't connected or if **Idle Speed** is above 0. Hover over it to see which.
+- **Test** runs the motor at a power you choose, so you can feel it without going into VRChat. Switch the test on, drag the slider, and it stops when you close the panel. Test is greyed out if the toy isn't connected or if **Idle Speed** is above 0. Hover over it to see which. Test follows the **Master intensity** from [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#toys), and does nothing while a [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop) is on.
 
 ### Input
 
@@ -100,14 +100,14 @@ A mode decides how an incoming value becomes motor power. The processor and ever
 | Mode | Feels like | Good for |
 |---|---|---|
 | `Raw` | The motor follows the value exactly | Most contacts and sliders |
-| `Smooth` | Like Raw, with the jitter averaged out | Values that jump around a lot |
-| `Rate` | Gets stronger the *faster* the value moves | Stroking, rubbing, anything where speed matters more than depth |
+| `Smooth` | Like Raw, but eases into changes instead of jumping | Values that jump around a lot |
+| `Rate` | Gets stronger the *faster* the value moves, and winds down when it stops moving | Stroking, rubbing, anything where speed matters more than depth |
 | `Constant` | A set power while on, off otherwise | Booleans: toggles, "is touching" contacts, buttons |
 
 A few details worth knowing:
 
 - **Constant** treats a boolean `true` as on. For floats, `0.5` and above counts as on.
-- **Smooth** with a level of 2 is a good place to start.
+- **Smooth** with a level of 2 is a good place to start. Go higher for slow, dreamy changes.
 - Each motor has one strength value per mode. If two parameters on the same motor both use Smooth, they share the same Smooth Level.
 - These strength values live under **Advanced** and only appear once something on the motor uses that mode.
 
@@ -116,6 +116,8 @@ A few details worth knowing:
 #### Range
 
 The weakest and strongest the motor will go, from 0 to 100. Anything above the top is capped, and anything weaker than the bottom (but not zero) gets bumped up to it. Lower the top if the toy is too intense, or raise the bottom so light touches still register. Drag either end, or click the numbers to type.
+
+The **Master intensity** in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#toys) applies on top of this, to every toy.
 
 If you see an arrows icon next to the name, **Flip Input** is on.
 
@@ -128,8 +130,8 @@ Click **Advanced** to open these. To keep it open, switch on *Expand advanced fe
 | **Idle Speed** | Power to use when no input is coming in | 0 to 100 | Always |
 | **Flip Input** | Turns float values upside down after processing | On / off | Always |
 | **Linear Speed** | How quickly to ask the toy to move, in milliseconds | 10 to 1000 | The feature is linear |
-| **Smooth Level** | How many values to average. Higher is smoother but slower to react | 1 to 20 | Something uses Smooth |
-| **Rate Level** | How quickly the motor winds down when movement stops. Higher stops sooner | 0.1 to 2 | Something uses Rate |
+| **Smooth Level** | How long to smooth changes over. Higher is smoother but slower to react | 1 to 20 | Something uses Smooth |
+| **Rate Level** | How quickly the motor winds down. Higher stops sooner | 0.1 to 2 | Something uses Rate |
 | **Constant Level** | Power used in Constant mode. `0.65` means 65% | 0.01 to 1 | Something uses Constant |
 
 **Idle Speed** only starts after the motor has received at least one value inside its Range, so the toy won't start buzzing the moment you connect it. While it's above 0, the **Test** button is unavailable.
@@ -138,7 +140,17 @@ Click **Advanced** to open these. To keep it open, switch on *Expand advanced fe
 
 **Linear Speed** is a request. The toy has the final say on how fast it actually moves.
 
-**Rate Level** takes some playing with to get right. Too low and the motor drags on after you stop, too high and it cuts out between strokes.
+**Smooth Level** is a length of time. Low levels take the edge off, high levels make long, slow changes:
+
+| Smooth Level | Smooths over about |
+|---|---|
+| 1 | 0.25 seconds |
+| 2 | 0.4 seconds |
+| 5 | 0.75 seconds |
+| 10 | 1.25 seconds |
+| 20 | 2 seconds |
+
+**Rate Level** takes some playing with to get right. Too low and the motor drags on after you stop, too high and it cuts out between strokes. The motor always winds down on its own once the movement stops, even if your avatar stops sending new values.
 
 ## Recipes
 
@@ -150,6 +162,8 @@ Click **Advanced** to open these. To keep it open, switch on *Expand advanced fe
 
 **A gentle background hum.** Set **Idle Speed** to something low like 5 to 10. It kicks in after the first touch and keeps going between interactions.
 
-**The toy is too much.** Lower the top of **Range**. The motor still follows the input, it just caps out lower.
+**The toy is too much.** Lower the top of **Range**. The motor still follows the input, it just caps out lower. To turn *every* toy down while keeping the full range of feel, use **Master intensity** in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#toys).
+
+**I need it to stop, now.** Press **Stop all toys** in the sidebar, or **Ctrl + Alt + P**. See [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop).
 
 **A stroker that glitches.** Lower **Update Rate** in Toy settings.

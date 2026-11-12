@@ -1,6 +1,6 @@
 # VibeCheck OSC API
 
-Your avatar can control VibeCheck, not just your toys. With a few parameters you can turn VibeCheck on from your expression menu, switch groups of toys on and off, or show a toy's battery on your avatar.
+Your avatar can control VibeCheck, not just your toys. With a few parameters you can turn VibeCheck on from your expression menu, switch groups of toys on and off, stop every toy in an emergency, or show a toy's battery on your avatar.
 
 The API is still young and only has a few endpoints so far. Ideas for more are welcome in the [Discord](https://discord.gg/C8ACSGSyfq).
 
@@ -20,6 +20,7 @@ All the addresses below are avatar parameter names. On the wire they start with 
 | [Turn VibeCheck on and scan](#turn-vibecheck-on) | `vibecheck/state` | bool | Avatar to VibeCheck |
 | [Turn VibeCheck off](#turn-vibecheck-off) | `vibecheck/api/state` | bool | Avatar to VibeCheck |
 | [Switch toys by anatomy](#switch-toys-by-anatomy) | `vibecheck/api/anatomy/{ANATOMY}/enabled` | bool | Avatar to VibeCheck |
+| [Panic stop](#panic-stop) | `vibecheck/api/panic` | bool | Avatar to VibeCheck |
 | [Toy battery](#toy-battery) | `vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery` | float | VibeCheck to avatar |
 
 ## Turning VibeCheck on and off
@@ -59,6 +60,16 @@ HandRight   Hands       Labia       Mouth       NA
 Nipples     Penis       Perineum    Testicles   Thighs
 Vagina      Vulva       Wrist
 ```
+
+## Panic stop
+
+`vibecheck/api/panic` (bool)
+
+Set it to `true` to stop every toy at once, exactly like the **Stop all toys** button or **Ctrl + Alt + P**. A float of `0.5` or more also counts as `true`. Works while VibeCheck is on.
+
+It can only stop: setting it back to `false` does nothing, so toys stay stopped until you press **Resume** in the app. That way a parameter that gets stuck or flips by accident can never start your toys again.
+
+A menu button or a "safe word" contact works well for this. More in [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop).
 
 ## Toy battery
 

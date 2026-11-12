@@ -10,6 +10,7 @@ From top to bottom:
 
 - **Logo**
 - **On/Off card**: the switch that turns VibeCheck on or off, with a status line underneath ("Turn on to connect to VRChat", "Listening to VRChat", or the scanning message).
+- **Stop all toys**: the [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop). Stops every toy at once (also **Ctrl + Alt + P**). It turns into an **All toys stopped** banner with a **Resume** button until you're ready to carry on.
 - **Toys**: the button to look for toys, then your toys in two groups:
   - **Connected**: toys that are online right now, with their battery level.
   - **Saved**: toys VibeCheck has seen before that are not connected. You can still change their settings.

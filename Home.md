@@ -28,6 +28,7 @@ When no toys are connected, the app's home screen shows these steps as a checkli
 | [Avatar Setup](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup) | Parameters, contacts and the SPS/TPS penetration systems |
 | [Toy Options List](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List) | Every toy and feature setting explained |
 | [VibeCheck Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings) | The Settings page |
+| [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop) | Stopping every toy at once: the button, Ctrl + Alt + P, and from VRChat |
 | [Themes](https://github.com/SutekhVRC/VibeCheck/wiki/Themes) | Changing the app's look, and making your own theme |
 | [Advanced Features](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features) | The VibeCheck OSC API for controlling the app from your avatar |
 | [FAQ](https://github.com/SutekhVRC/VibeCheck/wiki/FAQ) | Common problems and fixes |

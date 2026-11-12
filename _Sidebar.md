@@ -8,6 +8,7 @@
 **Using VibeCheck**
 - [Toy Options List](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List)
 - [VibeCheck Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings)
+- [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop)
 - [Themes](https://github.com/SutekhVRC/VibeCheck/wiki/Themes)
 - [Advanced Features](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features)
 
