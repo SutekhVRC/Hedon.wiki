@@ -49,7 +49,7 @@ Little quality-of-life switches.
 | **Expand advanced feature options** | The **Advanced** section of the [feature settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#advanced) (Idle Speed, Flip Input, mode levels) is already open |
 | **Turn on when scanning** | Pressing the scan button also turns VibeCheck on. With it off, you need to turn VibeCheck on before you can scan. Off by default |
 
-*Turn on when scanning* is remembered by the app window rather than VibeCheck's config file, so it won't come along if you copy your config to another computer.
+Every setting on this page, including your theme, *Turn on when scanning* and whether the sidebar is collapsed, is saved in VibeCheck's config file (`Config.json`). They're kept when you update, and come along if you copy your config to another computer.
 
 ## Theme
 
