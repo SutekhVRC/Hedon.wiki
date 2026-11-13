@@ -11,37 +11,29 @@ The parameters you use need to be **synced** parameters. That means either:
 - listed in your avatar's VRCExpressionParameters, or
 - driven by a Contact or PhysBone component.
 
-All the addresses below are avatar parameter names. On the wire they start with `/avatar/parameters/`, so `vibecheck/state` is really `/avatar/parameters/vibecheck/state`. On your avatar you just use the short name.
+All the addresses below are avatar parameter names. On the wire they start with `/avatar/parameters/`, so `vibecheck/api/state` is really `/avatar/parameters/vibecheck/api/state`. On your avatar you just use the short name.
 
 ## At a glance
 
 | What it does | Parameter | Type | Direction |
 |---|---|---|---|
-| [Turn VibeCheck on and scan](#turn-vibecheck-on) | `vibecheck/state` | bool | Avatar to VibeCheck |
-| [Turn VibeCheck off](#turn-vibecheck-off) | `vibecheck/api/state` | bool | Avatar to VibeCheck |
+| [Turn VibeCheck on (and scan) or off](#turning-vibecheck-on-and-off) | `vibecheck/api/state` | bool | Avatar to VibeCheck |
 | [Switch toys by anatomy](#switch-toys-by-anatomy) | `vibecheck/api/anatomy/{ANATOMY}/enabled` | bool | Avatar to VibeCheck |
 | [Panic stop](#panic-stop) | `vibecheck/api/panic` | bool | Avatar to VibeCheck |
 | [Toy battery](#toy-battery) | `vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery` | float | VibeCheck to avatar |
 
 ## Turning VibeCheck on and off
 
-On and off use **two different parameters**. That's because VibeCheck listens to different things depending on whether it's running.
-
-### Turn VibeCheck on
-
-`vibecheck/state` (bool)
-
-Set it to `true` while VibeCheck is **off**. VibeCheck turns on and scans for toys for the [Scan length](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#scan-length) set in Settings (30 seconds by default).
-
-Setting it to `false` does nothing. To turn VibeCheck off, use the next one.
-
-### Turn VibeCheck off
-
 `vibecheck/api/state` (bool)
 
-Set it to `false` while VibeCheck is **on**. VibeCheck turns off and stops any scan in progress.
+| Set it to | While VibeCheck is | What happens |
+|---|---|---|
+| `true` | **Off** | VibeCheck turns on and scans for toys for the [Scan length](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#scan-length) set in Settings (30 seconds by default) |
+| `false` | **On** | VibeCheck turns off and stops any scan in progress |
 
-Setting it to `true` does nothing. To turn VibeCheck on, use the one above.
+Anything else does nothing: `true` while it's already on, or `false` while it's already off. That makes it safe to wire to a menu toggle.
+
+Older versions used a separate parameter, `vibecheck/state`, to turn VibeCheck on. It no longer does anything, so if your avatar uses it, rename it to `vibecheck/api/state`.
 
 ## Switch toys by anatomy
 
