@@ -31,7 +31,7 @@ On and off use **two different parameters**. That's because VibeCheck listens to
 
 `vibecheck/state` (bool)
 
-Set it to `true` while VibeCheck is **off**. VibeCheck turns on and scans for toys for 10 seconds.
+Set it to `true` while VibeCheck is **off**. VibeCheck turns on and scans for toys for the [Scan length](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#scan-length) set in Settings (30 seconds by default).
 
 Setting it to `false` does nothing. To turn VibeCheck off, use the next one.
 

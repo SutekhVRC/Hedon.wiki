@@ -78,8 +78,8 @@ Ready-made support for penetration systems, so you don't have to wire up the par
 | System | Use it when |
 |---|---|
 | `None` | You only want your own parameters to drive the motor |
-| `Sps` | Your avatar uses [SPS](https://vrcfury.com/sps/). Based on the algorithm from [OGB](https://osc.toys/), made by SPS's creator |
-| `Tps` | Your avatar uses [TPS](https://www.poiyomi.com/TPS/wizard) |
+| `Sps` | Your avatar uses [SPS](https://vrcfury.com/sps/), older or SPS 3. See [Avatar Setup](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup#sps) |
+| `Tps` | Your avatar uses [TPS](https://www.poiyomi.com/TPS/wizard). Follows the deepest orifice or penetrator |
 
 You can use a processor and your own parameters together on the same motor.
 
@@ -88,10 +88,10 @@ You can use a processor and your own parameters together on the same motor.
 Narrows a processor down to specific sockets or penetrators. This is how you get "this toy reacts to my mouth, that toy reacts to everything else".
 
 - Type a tag and press Enter to add it. Click a tag's X to remove it.
-- A parameter is used if its name *contains* any of your tags.
+- An SPS socket, plug or touch zone is used if its **name** *contains* any of your tags.
 - With no tags, everything from the processor is used.
 
-If you left your SPS expression menu labels the way the SPS script made them, you can type a label exactly as it appears in the menu. Otherwise you can find the names in your avatar's controller parameters in Unity play mode. Filters currently only work with SPS.
+If you left your SPS expression menu labels the way the SPS script made them, a zone's name is its menu label, so you can type the label as it appears in the menu. Otherwise you can find the names in your avatar's controller parameters in Unity play mode (the part after `OGB/Socket/`, `OGB/Plug/` and so on). Filters only work with SPS; TPS ignores them.
 
 #### Modes
 
@@ -101,13 +101,15 @@ A mode decides how an incoming value becomes motor power. The processor and ever
 |---|---|---|
 | `Raw` | The motor follows the value exactly | Most contacts and sliders |
 | `Smooth` | Like Raw, but eases into changes instead of jumping | Values that jump around a lot |
-| `Rate` | Gets stronger the *faster* the value moves, and winds down when it stops moving | Stroking, rubbing, anything where speed matters more than depth |
+| `Rate` | Follows how *fast* the value moves: slow strokes are gentle, quick strokes are strong. Winds down smoothly when the movement stops | Stroking, rubbing, anything where speed matters more than depth |
 | `Constant` | A set power while on, off otherwise | Booleans: toggles, "is touching" contacts, buttons |
 
 A few details worth knowing:
 
 - **Constant** treats a boolean `true` as on. For floats, `0.5` and above counts as on.
 - **Smooth** with a level of 2 is a good place to start. Go higher for slow, dreamy changes.
+- **Rate** keeps going through full pull-outs, so a stroke that goes all the way out doesn't cut the motor each time. Small wobbles in the value are ignored.
+- **SPS 3 touch** already measures speed, so use `Raw` or `Smooth` for it rather than `Rate`.
 - Each motor has one strength value per mode. If two parameters on the same motor both use Smooth, they share the same Smooth Level.
 - These strength values live under **Advanced** and only appear once something on the motor uses that mode.
 
@@ -131,7 +133,8 @@ Click **Advanced** to open these. To keep it open, switch on *Expand advanced fe
 | **Flip Input** | Turns float values upside down after processing | On / off | Always |
 | **Linear Speed** | How quickly to ask the toy to move, in milliseconds | 10 to 1000 | The feature is linear |
 | **Smooth Level** | How long to smooth changes over. Higher is smoother but slower to react | 1 to 20 | Something uses Smooth |
-| **Rate Level** | How quickly the motor winds down. Higher stops sooner | 0.1 to 2 | Something uses Rate |
+| **Rate Sensitivity** | How strongly stroke speed turns into power. Higher reaches full power with slower strokes | 0.25 to 4 | Something uses Rate |
+| **Rate Wind-down** | How quickly the motor winds down once you stop moving. Higher stops sooner | 0.1 to 2 | Something uses Rate |
 | **Constant Level** | Power used in Constant mode. `0.65` means 65% | 0.01 to 1 | Something uses Constant |
 
 **Idle Speed** only starts after the motor has received at least one value inside its Range, so the toy won't start buzzing the moment you connect it. While it's above 0, the **Test** button is unavailable.
@@ -150,7 +153,9 @@ Click **Advanced** to open these. To keep it open, switch on *Expand advanced fe
 | 10 | 1.25 seconds |
 | 20 | 2 seconds |
 
-**Rate Level** takes some playing with to get right. Too low and the motor drags on after you stop, too high and it cuts out between strokes. The motor always winds down on its own once the movement stops, even if your avatar stops sending new values.
+**Rate Sensitivity** sets how fast you need to stroke for full power. At 1, about one full in-and-out stroke per second is full power, and slower strokes are gentler. Raise it if you'd rather not stroke that fast, lower it if everything feels maxed out.
+
+**Rate Wind-down** sets how long the motor lingers after you stop. At the default of 0.4 it fades to about a third in under half a second and stops within a couple of seconds. Lower it for a longer tail, raise it for a quicker stop. The motor always winds down on its own once the movement stops, even if your avatar stops sending new values.
 
 ## Recipes
 
@@ -165,5 +170,7 @@ Click **Advanced** to open these. To keep it open, switch on *Expand advanced fe
 **The toy is too much.** Lower the top of **Range**. The motor still follows the input, it just caps out lower. To turn *every* toy down while keeping the full range of feel, use **Master intensity** in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#toys).
 
 **I need it to stop, now.** Press **Stop all toys** in the sidebar, or **Ctrl + Alt + P**. See [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop).
+
+**Speed, not depth.** Set **Mode** to `Rate`, then tune **Rate Sensitivity** until your usual stroke speed feels right.
 
 **A stroker that glitches.** Lower **Update Rate** in Toy settings.

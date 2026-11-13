@@ -24,6 +24,12 @@
 - **The sidebar is just a column of icons.**
   - It is collapsed. Click the logo tile at the top to expand it.
 
+- **A toy's battery says "Pending".**
+  - Toys show up as soon as they connect, and VibeCheck reads the battery a few seconds later. If it stays on Pending, the toy didn't answer; VibeCheck tries again regularly while it's connected.
+
+- **VibeCheck stopped receiving anything from VRChat, even after restarting VibeCheck.**
+  - If nothing is listening on VibeCheck's port for a moment while VRChat is running (for example when you close VibeCheck and start another OSC app, or the other way round), VRChat can give up and stop sending OSC for the rest of the session. Its log then says "OSC sending failed too often". Restart VRChat to fix it. Start VibeCheck (or your other OSC app) before VRChat, and avoid swapping them while VRChat is open. This happens most on Linux (Proton).
+
 # Connection issues
 
 ## Common Bluetooth Issues
@@ -42,6 +48,15 @@
   - If using a Bluetooth adapter, make sure to disable your onboard Bluetooth device in Device Manager if you have one.
   - Plug in the Bluetooth adapter.
   - Start VibeCheck, turn it on, and press **Look for toys**. See [Connecting Toys](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys).
+
+# Avatar issues
+
+- **My SPS 3 plug (penetrator) never makes the toy react, but sockets work.**
+  - VibeCheck reads the plug's length from VRChat's OSCQuery, because VRChat never sends it over OSC. Make sure VibeCheck and VRChat are on the same computer and nothing blocks local network discovery (mDNS, used to find VRChat's OSCQuery). Turning VibeCheck off and on, or switching avatars, makes it look again.
+  - The same applies to an older SPS plug in an SPS 3 socket: the socket's size also comes from OSCQuery.
+
+- **My SPS Input Filter stopped matching after updating.**
+  - Tags now match the socket's, plug's or touch zone's **name** (usually its menu label), not anywhere in the parameter. Change the tag to the zone's name. See [Avatar Setup](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup#sps-input-filter).
 
 # Avatar Configuration
 

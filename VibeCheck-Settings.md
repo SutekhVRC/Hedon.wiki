@@ -28,13 +28,21 @@ Turns every toy up or down at once, from 0 to 100%. Unlike lowering **Range**, i
 
 To stop everything instead, use the [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop).
 
+### Scan length
+
+How long **Look for toys** keeps searching before it stops by itself: 10 seconds, 30 seconds (the default), 1 minute, 2 minutes, 5 minutes, or **Until I stop it**.
+
+- Toys show up as soon as they connect, so a longer scan never makes you wait. Press the button again to stop early.
+- It also applies to **Scan On Disconnect** and to turning VibeCheck on from your avatar.
+- It's saved in VibeCheck's config, so it's remembered when you restart.
+
 ## General
 
 Little quality-of-life switches.
 
 | Setting | When it's on |
 |---|---|
-| **Scan On Disconnect** | If a toy drops out, VibeCheck scans for 10 seconds to try to get it back |
+| **Scan On Disconnect** | If a toy drops out, VibeCheck scans to try to get it back, for the [Scan length](#scan-length) |
 | **Minimize On Exit** | Closing the window sends VibeCheck to the system tray instead of quitting it |
 | **Desktop Notifications** | You get a notification when a toy connects or disconnects |
 | **Open toy settings by default** | A toy's page opens with its [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-settings) (OSC Data, Anatomy, Update Rate) already showing |
