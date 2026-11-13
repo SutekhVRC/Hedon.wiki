@@ -45,7 +45,7 @@ What drives the motor:
 
 - **Strongest wins:** the motor follows the strongest reading from any zone your Input Filter lets through.
 - **Linear toys** (strokers) follow depth only, since touch has no position to move to.
-- **Touch speed:** on newer avatars, touch follows how fast the hand is moving (1 m/s is full power) instead of how close it is.
+- **Touch speed:** on newer avatars, touch follows how fast the hand is moving (1 m/s is full power) instead of how close it is. A hand resting still gives 0. Use the `Raw` or `Smooth` [mode](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#modes) for this: the value is already a speed, so `Rate` would react to changes in speed instead, which feels odd.
 - **SPS 3 depth** is worked out from the plug's real length, so it goes from 0 at the tip to full power at the base. VibeCheck reads the plug length and socket size from VRChat automatically (see below).
 - **Haptics off:** if your avatar turns its SPS haptics off (`OGB/HapticsDisabled`), the motor drops to 0 (Idle Speed still applies).
 - **Before any contact** nothing is sent, so Idle Speed doesn't start on its own.
