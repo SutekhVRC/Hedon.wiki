@@ -6,6 +6,7 @@
   - You either have no WebView2 runtime installed OR your WebView2 runtime install is broken. [Install WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section), or if it shows up as installed in your program list in Control Panel, try clicking Repair on it.
 
 - **App fails to bind or seems to not receive any OSC data.**
+  - Open [Diagnostics](https://github.com/SutekhVRC/VibeCheck/wiki/Diagnostics) (the pulse icon next to Settings) while VibeCheck is on. If the OSC log stays empty while you move in VRChat, nothing is reaching VibeCheck.
   - Make sure you don't have two instances of VibeCheck open at the same time!
   - You may have multiple OSC apps binding to the same ports. If that is the case and both apps must receive from VRChat, use [VOR](https://github.com/SutekhVRC/VOR/releases/latest) to route VRChat data to both apps, and set VibeCheck's OSC Bind address in **Settings > Connection**.
 
@@ -28,7 +29,7 @@
   - Toys show up as soon as they connect, and VibeCheck reads the battery a few seconds later. If it stays on Pending, the toy didn't answer; VibeCheck tries again regularly while it's connected.
 
 - **VibeCheck stopped receiving anything from VRChat, even after restarting VibeCheck.**
-  - If nothing is listening on VibeCheck's port for a moment while VRChat is running (for example when you close VibeCheck and start another OSC app, or the other way round), VRChat can give up and stop sending OSC for the rest of the session. Its log then says "OSC sending failed too often". Restart VRChat to fix it. Start VibeCheck (or your other OSC app) before VRChat, and avoid swapping them while VRChat is open. This happens most on Linux (Proton).
+  - If nothing is listening on VibeCheck's port for a moment while VRChat is running (for example when you close VibeCheck and start another OSC app, or the other way round), VRChat can give up and stop sending OSC for the rest of the session. Its log then says "OSC sending failed too often". Restart VRChat to fix it. Start VibeCheck (or your other OSC app) before VRChat, and avoid swapping them while VRChat is open. To check what VRChat sends, use [Diagnostics](https://github.com/SutekhVRC/VibeCheck/wiki/Diagnostics) instead of a separate OSC tool. This happens most on Linux (Proton).
 
 # Connection issues
 

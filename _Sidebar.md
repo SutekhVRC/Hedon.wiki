@@ -13,6 +13,7 @@
 - [Advanced Features](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features)
 
 **Help**
+- [Diagnostics](https://github.com/SutekhVRC/VibeCheck/wiki/Diagnostics)
 - [FAQ](https://github.com/SutekhVRC/VibeCheck/wiki/FAQ)
 - [Discord](https://discord.gg/C8ACSGSyfq)
 
