@@ -23,6 +23,12 @@
 - **I can't find OSC Data, Anatomy or Update Rate for a toy.**
   - Press **Toy settings** in the toy page's header. To show them by default, switch on **Open toy settings by default** in Settings.
 
+- **The Input heading says "VRChat not found", or the parameter list doesn't open.**
+  - VibeCheck reads your avatar's parameters from VRChat's OSCQuery. Make sure VRChat is running with OSC on (Action Menu > Options > OSC), on the same computer, and that nothing blocks local network discovery (mDNS). Press the refresh button next to the message to try again. You can still type parameter names yourself.
+
+- **A toy starts moving as soon as I turn VibeCheck on.**
+  - VibeCheck now reads your avatar's current values when it turns on, so toys match your avatar straight away. If a feature has **Idle Speed** set, it starts at that level; if a contact is already active, the toy follows it. Set Idle Speed to 0 if you want the toy to stay still until something happens.
+
 - **The Test button is greyed out.**
   - Testing only works for a connected toy whose feature has **Idle Speed** set to 0. Hover the button to see which applies.
 

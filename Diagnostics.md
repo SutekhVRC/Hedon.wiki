@@ -26,7 +26,7 @@ Switching between tools while VRChat is running can leave the port with nobody l
 Things to know:
 - VRChat only sends a parameter when it **changes**. A parameter that's still at its default won't show up until it moves.
 - The list starts over when you change avatar, so it only ever shows your current avatar.
-- For SPS, VibeCheck also reads a few settings from VRChat's OSCQuery that VRChat never sends, such as an SPS 3 plug's length. Those show up here too, with a small **OSCQuery** tag. The tag goes away if VRChat later sends the parameter itself.
+- When VibeCheck turns on, and after each avatar change, it reads your avatar's current values from VRChat's OSCQuery, so toys match your avatar straight away (and SPS settings VRChat never sends, such as an SPS 3 plug's length, are known). Values read that way have a small **OSCQuery** tag, which goes away once VRChat sends the parameter itself.
 
 Below that there's a section for **each connected toy**. For each motor, you can follow every input step by step:
 - the input processor (SPS or TPS) or each parameter;
@@ -43,7 +43,7 @@ Every OSC message VibeCheck receives, newest first, including:
 - parameters **no toy uses**, so you can find the name you need;
 - values the toys can't use, such as Int or text values;
 - avatar changes, highlighted;
-- values VibeCheck read from VRChat's **OSCQuery**, marked "from OSCQuery" in a different colour, and whether VibeCheck could reach VRChat's OSCQuery at all. If you use SPS 3 and a plug or socket doesn't react, check here that its `LengthMult2` or `DepthRadius` was found.
+- values VibeCheck read from VRChat's **OSCQuery**: SPS settings one by one, marked "from OSCQuery" in a different colour, and one line for how many other values were read. It also says if VibeCheck couldn't reach VRChat's OSCQuery. If you use SPS 3 and a plug or socket doesn't react, check here that its `LengthMult2` or `DepthRadius` was found.
 
 ## Tools
 
