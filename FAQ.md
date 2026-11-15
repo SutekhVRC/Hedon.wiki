@@ -2,6 +2,9 @@
 
 # Problems with the app
 
+- **How do I report a bug?**
+  - Open an issue on [GitHub](https://github.com/SutekhVRC/VibeCheck/issues) or ask in the [Discord](https://discord.gg/C8ACSGSyfq), and attach your log file: **Settings > Troubleshooting > Open log folder**, then `VibeCheck.log` (or `VibeCheck.old.log` if VibeCheck crashed and you've restarted it). Personal details are left out of it; see [Log files](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#log-files).
+
 - **App instantly closes/crashes when starting (Windows).**
   - You either have no WebView2 runtime installed OR your WebView2 runtime install is broken. [Install WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section), or if it shows up as installed in your program list in Control Panel, try clicking Repair on it.
 
@@ -34,6 +37,12 @@
 
 - **A toy's battery says "Pending".**
   - Toys show up as soon as they connect, and VibeCheck reads the battery a few seconds later. If it stays on Pending, the toy didn't answer; VibeCheck tries again regularly while it's connected.
+
+- **VibeCheck said my settings couldn't be read, and there's a `.bad` file.**
+  - VibeCheck found a settings file it couldn't make sense of (it may have been cut short by a crash or a full disk). Rather than delete it, it renamed it, adding `.bad` on the end, and started over with default settings:
+    - `Config.json.bad` is your old app settings. VibeCheck now uses the defaults, so set things up again in Settings.
+    - `<toy name>.json.bad` (in the `ToyConfigs` folder) is a toy's old settings. That toy now starts with default settings.
+  - The files are in `~/.config/com.vibecheck` on Linux and `%APPDATA%\com.vibecheck` on Windows. You can delete them once you don't need them, or send one with a bug report if this keeps happening.
 
 - **VibeCheck stopped receiving anything from VRChat, even after restarting VibeCheck.**
   - If nothing is listening on VibeCheck's port for a moment while VRChat is running (for example when you close VibeCheck and start another OSC app, or the other way round), VRChat can give up and stop sending OSC for the rest of the session. Its log then says "OSC sending failed too often". Restart VRChat to fix it. Start VibeCheck (or your other OSC app) before VRChat, and avoid swapping them while VRChat is open. To check what VRChat sends, use [Diagnostics](https://github.com/SutekhVRC/VibeCheck/wiki/Diagnostics) instead of a separate OSC tool. This happens most on Linux (Proton).

@@ -86,6 +86,14 @@ Puts every setting on this page back to its default: connection, master intensit
 - Your toys' settings are kept. To forget a toy, see [Removing a toy](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#removing-a-toy).
 - The connection goes back to **Automatic (OSCQuery)**, but VibeCheck keeps the same port, so VRChat can still find it. If you used **Manual** with your own addresses (for example for VOR), set them again.
 
+### Log files
+
+VibeCheck keeps a log of what it's doing, for bug reports. Press **Open log folder** to find it.
+
+- `VibeCheck.log` is the current session, and `VibeCheck.old.log` the one before. After a crash, restart VibeCheck and send `VibeCheck.old.log`.
+- The folder is `~/.local/share/com.vibecheck/logs` on Linux and `%LOCALAPPDATA%\com.vibecheck\logs` on Windows. It never grows past about 10 MB.
+- Before anything is written, VibeCheck leaves out personal details: your home folder and account name, your computer's name, IP and Bluetooth addresses, and VRChat user, avatar and world IDs. Toy names and avatar parameter names stay in, as they're needed to find problems. Have a look before posting it if you like; it's plain text.
+
 ## About
 
 Shows which version of VibeCheck you have. When there's an update, an **Update** button shows up here. Press it and VibeCheck downloads the update, installs it and restarts.

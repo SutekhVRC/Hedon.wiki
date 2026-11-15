@@ -2,7 +2,7 @@
 
 An app to connect Bluetooth sex toys to your VRChat avatar using VRChat's OSC.
 
-**Please report bugs/issues or feature requests if you have them!**
+**Please report bugs/issues or feature requests if you have them!** Attaching your [log file](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#log-files) helps a lot.
 
 [![GitHub all releases](https://img.shields.io/github/downloads/SutekhVRC/VibeCheck/total?color=pink&logoColor=pink&style=for-the-badge)](https://github.com/SutekhVRC/VibeCheck/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/C8ACSGSyfq)
