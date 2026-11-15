@@ -8,7 +8,7 @@ Open it with the pulse icon next to **Settings** at the bottom of the sidebar. I
 
 ## Why use it instead of an OSC tool
 
-While VibeCheck is on, it listens on your OSC port (9001 by default), so it already sees everything VRChat sends. You don't need to close VibeCheck and open another OSC tool to check.
+While VibeCheck is on, it listens on its OSC port (shown in **Settings > Connection**), so it already sees everything VRChat sends. You don't need to close VibeCheck and open another OSC tool to check.
 
 Switching between tools while VRChat is running can leave the port with nobody listening for a moment. VRChat counts every failed send, and after a few it logs "OSC sending failed too often" and **stops sending OSC until you restart VRChat**. This is especially likely on Linux through Proton. Using Diagnostics avoids that completely.
 

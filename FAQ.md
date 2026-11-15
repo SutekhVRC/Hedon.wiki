@@ -8,7 +8,8 @@
 - **App fails to bind or seems to not receive any OSC data.**
   - Open [Diagnostics](https://github.com/SutekhVRC/VibeCheck/wiki/Diagnostics) (the pulse icon next to Settings) while VibeCheck is on. If the OSC log stays empty while you move in VRChat, nothing is reaching VibeCheck.
   - Make sure you don't have two instances of VibeCheck open at the same time!
-  - You may have multiple OSC apps binding to the same ports. If that is the case and both apps must receive from VRChat, use [VOR](https://github.com/SutekhVRC/VOR/releases/latest) to route VRChat data to both apps, and set VibeCheck's OSC Bind address in **Settings > Connection**.
+  - In **Settings > Connection**, check that **VRChat** says *Found* (automatic mode). If it doesn't, make sure VRChat is running with OSC on; turning OSC off and on again in VRChat's Action Menu can help.
+  - In **Manual** mode, you may have multiple OSC apps binding to the same ports. Switch to **Automatic (OSCQuery)**, which gives VibeCheck its own port, or use [VOR](https://github.com/SutekhVRC/VOR/releases/latest) to route VRChat data to both apps.
 
 - **Pressing "Look for toys" only shows "Turn on VibeCheck first".**
   - VibeCheck needs to be on before it can scan. Turn it on with the On/Off switch at the top of the sidebar, or switch on **Turn on when scanning** in Settings to have the scan button do it for you.

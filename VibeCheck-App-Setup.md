@@ -34,7 +34,7 @@ When no toys are online, the main panel walks you through the first steps and ti
 ![Home screen checklist](images/home-screen-checklist.png)
 
 1. **Run VibeCheck.**
-2. **Check your OSC ports** if VibeCheck is not your only OSC app that *receives* data from VRChat. If you use several, consider the OSC router app [VOR](https://github.com/SutekhVRC/VOR/releases/latest), then set VibeCheck's OSC Bind address in **Settings > Connection**. If VibeCheck is your only one, skip this step.
+2. **Ports:** nothing to do. VibeCheck connects to VRChat automatically over OSCQuery on its own port, so it works alongside other OSC apps. If you'd rather set the ports yourself, switch **Settings > Connection** to **Manual** (see [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#connection)).
 3. **Turn VibeCheck on** with the On/Off switch (in the sidebar, or step 1 of the checklist).
 4. **Find your toys.** [Set up your Bluetooth connection](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys), turn your toy on, and press **Look for toys** (in the sidebar's Toys section, or step 2 of the checklist). Scans last 10 seconds.
    - VibeCheck needs to be on before it can scan. To have the scan button turn the app on for you, switch on **Turn on when scanning** in Settings.

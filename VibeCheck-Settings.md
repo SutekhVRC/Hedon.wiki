@@ -6,7 +6,23 @@ Press **Settings** at the bottom of the sidebar. Almost everything here saves th
 
 ## Connection
 
-Where VibeCheck listens and talks over OSC. If you haven't changed VRChat's OSC ports, leave these alone.
+How VibeCheck and VRChat find each other. **Connect to VRChat** has two choices; switching turns VibeCheck off, so turn it back on afterwards.
+
+### Automatic (OSCQuery), the default
+
+VibeCheck picks its own port and VRChat finds it on its own over OSCQuery, so VibeCheck doesn't clash with other OSC apps and you don't need a router app like VOR.
+
+- **VibeCheck listens on** shows the port. It's picked once and kept, so it's the same every time you start VibeCheck.
+- **Port 9001** is VRChat's default port. VRChat keeps sending there too, so VibeCheck holds it (and ignores what arrives) unless another app is using it. On Linux, VRChat stops sending OSC altogether if nothing listens on 9001.
+- **VRChat** shows whether VRChat was found. Once it is, battery levels are sent to the port VRChat says it listens on.
+- VRChat sends to your computer's network address rather than `127.0.0.1`, so in this mode VibeCheck's OSC port is reachable from your local network. Use **Manual** if you'd rather keep it on `127.0.0.1` only.
+- If VRChat doesn't seem to send anything, turn OSC off and on again in VRChat's Action Menu (VRChat sometimes gets stuck when OSC is toggled), or check [Diagnostics](https://github.com/SutekhVRC/VibeCheck/wiki/Diagnostics).
+
+If you updated from a version before 0.6.8 and had changed the addresses below (for example for VOR), VibeCheck stays on **Manual** for you.
+
+### Manual
+
+Set the addresses yourself. If you haven't changed VRChat's OSC ports, leave these alone.
 
 | Setting | What it is | Default |
 |---|---|---|
