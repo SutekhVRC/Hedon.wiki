@@ -30,7 +30,7 @@ Notes:
 - VibeCheck must be on before it can scan. If it is off, pressing the button shows a reminder instead. To have the button turn VibeCheck on for you, switch on **Turn on when scanning** in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings).
 - With **Scan On Disconnect** on (in Settings), VibeCheck scans automatically when a toy disconnects, to try to reconnect it. That scan stops after the scan length too.
 - Lovense toys can also connect through Lovense's USB dongle. Only the newer dongle (the kind your computer sees as an input device) is supported; the older serial dongle no longer is.
-- Toys you have connected before stay in the sidebar under **Saved** while they are offline, with their settings kept.
+- Toys you have connected before stay in the sidebar under **Saved** while they are offline, with their settings kept. To forget one, open it and use the trash icon ([Removing a toy](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#removing-a-toy)).
 - The scan button's wording changes with the [theme](https://github.com/SutekhVRC/VibeCheck/wiki/Themes) (for example "Scan for toys" or "SCAN").
 
 ## Common Bluetooth Issues

@@ -23,6 +23,12 @@
 - **The Test button is greyed out.**
   - Testing only works for a connected toy whose feature has **Idle Speed** set to 0. Hover the button to see which applies.
 
+- **I want to get rid of an old toy under Saved.**
+  - Open it and click the trash icon in the header, then **Delete Toy?** to confirm. See [Removing a toy](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#removing-a-toy).
+
+- **I changed a lot of settings and want to start over.**
+  - **Settings > Troubleshooting > Reset VibeCheck settings** puts every app setting back to its default. Your toys' settings are kept.
+
 - **The sidebar is just a column of icons.**
   - It is collapsed. Click the logo tile at the top to expand it.
 

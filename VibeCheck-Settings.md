@@ -79,6 +79,13 @@ VRChat saves a list of each avatar's parameters the first time you use that avat
 
 Use it when your avatar's parameters stop reaching VibeCheck, or after you add new parameters to an avatar you've used before. Press **Reset**, then press it again within a few seconds to confirm. Reload your avatar in VRChat afterwards.
 
+### Reset VibeCheck settings
+
+Puts every setting on this page back to its default: connection, master intensity, scan length, the General switches, theme and the sidebar. Press **Reset**, then press it again within a few seconds to confirm. VibeCheck turns off, so turn it back on afterwards.
+
+- Your toys' settings are kept. To forget a toy, see [Removing a toy](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#removing-a-toy).
+- The connection goes back to **Automatic (OSCQuery)**, but VibeCheck keeps the same port, so VRChat can still find it. If you used **Manual** with your own addresses (for example for VOR), set them again.
+
 ## About
 
 Shows which version of VibeCheck you have. When there's an update, an **Update** button shows up here. Press it and VibeCheck downloads the update, installs it and restarts.

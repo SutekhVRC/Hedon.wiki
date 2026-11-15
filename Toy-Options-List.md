@@ -6,13 +6,21 @@ This is where you decide how your toy reacts to your avatar: what it listens to,
 
 Click a toy in the sidebar to open its page.
 
-- **The header** shows the toy's name, whether it's connected, its battery, and a **Toy settings** button.
+- **The header** shows the toy's name, whether it's connected, its battery, and a **Toy settings** button. An offline toy also has a trash icon to [remove it](#removing-a-toy).
 - **The feature tabs** sit under the header, one per motor (*Vibrator 1*, *Rotator 1* and so on). Each tab shows whether that motor is on and how many parameters drive it.
 - **The feature box** under the tabs holds all the settings for the tab you picked.
 
 ![Toy page](images/toy_page.png)
 
 Every slider shows its number next to it. Click the number to type an exact value.
+
+### Removing a toy
+
+To forget a toy you no longer use, open it while it's offline and click the trash icon in the header. It changes to **Delete Toy?**; click it again within a few seconds to remove the toy and its saved settings. If you don't, it closes again.
+
+- Only offline toys can be removed, so turn the toy off or disconnect it first.
+- Toys of the same model share their settings, so removing one forgets the settings for all of them.
+- If the toy connects again later, it comes back with default settings.
 
 ## Quick start: get a motor reacting
 
@@ -58,7 +66,7 @@ Each motor has its own settings. The feature box has a header, then three sectio
 
 ### The header
 
-- **Enabled** turns this motor on or off. A disabled motor ignores everything.
+- **Enabled** turns this motor on or off. A disabled motor ignores everything. Turning it off while it's running stops it straight away (a stroker returns to the bottom).
 - **Test** runs the motor at a power you choose, so you can feel it without going into VRChat. Switch the test on, drag the slider, and it stops when you close the panel. Test is greyed out if the toy isn't connected or if **Idle Speed** is above 0. Hover over it to see which. Test follows the **Master intensity** from [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#toys), and does nothing while a [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop) is on.
 
 ### Input

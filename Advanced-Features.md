@@ -39,7 +39,7 @@ Older versions used a separate parameter, `vibecheck/state`, to turn VibeCheck o
 
 `vibecheck/api/anatomy/{ANATOMY}/enabled` (bool)
 
-Turns every motor on every connected toy with that [anatomy tag](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#anatomy) on (`true`) or off (`false`). Works while VibeCheck is on.
+Turns every motor on every connected toy with that [anatomy tag](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#anatomy) on (`true`) or off (`false`). Works while VibeCheck is on. Motors turned off stop straight away.
 
 For example, `vibecheck/api/anatomy/Vagina/enabled` set to `false` turns off every toy tagged `Vagina`. Pair it with your SPS socket toggles so the toys follow whichever sockets are active.
 
