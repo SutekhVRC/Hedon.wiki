@@ -29,6 +29,12 @@
 - **A toy starts moving as soon as I turn VibeCheck on.**
   - VibeCheck now reads your avatar's current values when it turns on, so toys match your avatar straight away. If a feature has **Idle Speed** set, it starts at that level; if a contact is already active, the toy follows it. Set Idle Speed to 0 if you want the toy to stay still until something happens.
 
+- **My toys stopped on their own, and the Diagnostics log says `vrchat disconnected`.**
+  - VibeCheck stops every toy when VRChat closes or crashes, so nothing keeps running at its last level. It notices by checking VRChat's OSCQuery every few seconds; VRChat counts as gone after about 6 to 9 seconds without an answer. When VRChat is back, toys follow your avatar again. If this happens while VRChat is still running, something kept VibeCheck from reaching VRChat for a few seconds; please report it with your log file.
+
+- **My toys pause for a moment when I load a world or change avatar.**
+  - That's on purpose: VibeCheck stops toys on every avatar change, so nothing from the old avatar carries over. Loading a world reloads your avatar, so toys stop briefly, then pick up your avatar's values again.
+
 - **The Test button is greyed out.**
   - Testing only works for a connected toy whose feature has **Idle Speed** set to 0. Hover the button to see which applies.
 

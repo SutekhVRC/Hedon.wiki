@@ -43,7 +43,8 @@ Every OSC message VibeCheck receives, newest first, including:
 - parameters **no toy uses**, so you can find the name you need;
 - values the toys can't use, such as Int or text values;
 - avatar changes, highlighted;
-- values VibeCheck read from VRChat's **OSCQuery**: SPS settings one by one, marked "from OSCQuery" in a different colour, and one line for how many other values were read. It also says if VibeCheck couldn't reach VRChat's OSCQuery. If you use SPS 3 and a plug or socket doesn't react, check here that its `LengthMult2` or `DepthRadius` was found.
+- values VibeCheck read from VRChat's **OSCQuery**: SPS settings one by one, marked "from OSCQuery" in a different colour, and one line for how many other values were read. It also says if VibeCheck couldn't reach VRChat's OSCQuery. If you use SPS 3 and a plug or socket doesn't react, check here that its `LengthMult2` or `DepthRadius` was found;
+- **events**, in italics: VRChat or a toy **connected** or **disconnected**, and a toy **started** or **stopped** moving. A toy counts as stopped once all its motors have been off for a second. Toys are shown by VibeCheck's internal name, such as `toy:lovense_lush:0`. If a toy stops when you didn't expect it to, look here for `vrchat disconnected` or the toy disconnecting.
 
 ## Tools
 
