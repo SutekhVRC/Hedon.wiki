@@ -61,6 +61,12 @@
 
 # Connection issues
 
+## No Bluetooth on my PC
+  - Use [Intiface Central](https://github.com/SutekhVRC/VibeCheck/wiki/Intiface-Central) on your phone: pair your toys with it, then choose **Intiface Central** under **Settings > Toys > Toy connection** and enter the address it shows. Your phone and PC need to be on the same Wi-Fi.
+
+## My toys disconnected and VibeCheck says it lost the connection to Intiface
+  - Intiface closed, the phone went to sleep, or the Wi-Fi dropped. VibeCheck keeps trying to reconnect every few seconds: open Intiface and start its server again, and your toys come back.
+
 ## Common Bluetooth Issues
   - Your Bluetooth adapter may just be really weak. (Feel free to ask for Bluetooth adapter recommendations.)
   - Make sure your Bluetooth adapter/dongle supports LE.

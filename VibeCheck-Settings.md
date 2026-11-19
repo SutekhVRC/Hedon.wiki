@@ -33,6 +33,15 @@ Editing either one brings up **Apply** and **Revert** buttons. Applying turns Vi
 
 ## Toys
 
+### Toy connection
+
+How VibeCheck reaches your toys:
+
+- **This computer (Bluetooth)**, the default: VibeCheck's own Bluetooth connection (and the Lovense USB dongle).
+- **Intiface Central**: through the Intiface Central app on your phone or a computer, for computers without Bluetooth. Enter the address Intiface shows and press **Enter**. See [Intiface Central](https://github.com/SutekhVRC/VibeCheck/wiki/Intiface-Central).
+
+The line underneath shows how it's doing: **Bluetooth ready** or **Connected to Intiface**, **Connecting…**, or why it isn't connected. Switching disconnects the toys on the old connection.
+
 ### Master intensity
 
 Turns every toy up or down at once, from 0 to 100%. Unlike lowering **Range**, it keeps the full range of feel, just gentler: at 60%, full power becomes 60% and half power becomes 30%.
@@ -81,7 +90,7 @@ Use it when your avatar's parameters stop reaching VibeCheck, or after you add n
 
 ### Reset VibeCheck settings
 
-Puts every setting on this page back to its default: connection, master intensity, scan length, the General switches, theme and the sidebar. Press **Reset**, then press it again within a few seconds to confirm. VibeCheck turns off, so turn it back on afterwards.
+Puts every setting on this page back to its default: connection, toy connection (back to this computer's Bluetooth), master intensity, scan length, the General switches, theme and the sidebar. Press **Reset**, then press it again within a few seconds to confirm. VibeCheck turns off, so turn it back on afterwards.
 
 - Your toys' settings are kept. To forget a toy, see [Removing a toy](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#removing-a-toy).
 - The connection goes back to **Automatic (OSCQuery)**, but VibeCheck keeps the same port, so VRChat can still find it. If you used **Manual** with your own addresses (for example for VOR), set them again.

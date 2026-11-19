@@ -3,6 +3,7 @@
 **Getting started**
 - [VibeCheck App Setup](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-App-Setup)
 - [Connecting Toys](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys)
+- [Intiface Central](https://github.com/SutekhVRC/VibeCheck/wiki/Intiface-Central) (no Bluetooth on your PC)
 - [Avatar Setup](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup)
 
 **Using VibeCheck**

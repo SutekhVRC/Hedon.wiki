@@ -1,5 +1,7 @@
 # Bluetooth
 
+> **No Bluetooth on your computer?** You can connect your toys to [Intiface Central](https://github.com/SutekhVRC/VibeCheck/wiki/Intiface-Central) on your phone instead, and VibeCheck drives them through it.
+
 **I RECOMMEND READING BPIO's HARDWARE DOC**
 [ButtplugIO's Bluetooth hardware documentation](https://how.do.i.get.buttplug.in/hardware/bluetooth.html#what-type-of-bluetooth-dongle-should-i-use)
 
