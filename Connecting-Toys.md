@@ -43,3 +43,4 @@ Notes:
 - [Motherboard integrated Bluetooth radios interfering](https://kb.plugable.com/bluetooth-adapter/your-computer-has-had-a-different-bluetooth-adapter-previously-or-has-a-built-in-adapter)
 - Windows only supports the use of 1 generic Bluetooth interface at a time.
 - [Windows OS only supports the use of 1 Bluetooth radio](https://docs.microsoft.com/en-us/windows-hardware/drivers/bluetooth/bluetooth-faq#how-many-bluetooth-radios-can-windows-support)
+- Sometimes the NIC's SoC will die or bug, if you suspect this to be the case power down your PC completely and turn off the PSU and unplug it. Then press the power button for around 30 seconds. For example, this happens with MediaTek onboard wireless/bluetooth adapters for certain motherboards...
