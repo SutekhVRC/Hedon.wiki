@@ -12,26 +12,28 @@ VibeCheck normally connects to toys with your computer's own Bluetooth. If your 
 
 1. Open **Intiface Central** and press **Start Server**.
 2. Note the server address it shows, for example `192.168.1.20:12345`. On the same computer as VibeCheck, it's `127.0.0.1:12345`.
-3. In VibeCheck, open **Settings > Toys > Toy connection** and choose **Intiface Central**.
+3. In VibeCheck, open **Settings > Toys** and set **Toy connection** to **Intiface**.
 4. Type the address into **Intiface address** and press **Enter**. You don't need the `ws://` in front.
-5. The status under it changes to **Connected to Intiface**.
+5. The light next to **Toy connection** turns green (hover it: *Connected to Intiface*).
 6. Connect your toys in Intiface (its device list), or press **Look for toys** in VibeCheck, which asks Intiface to search. They show up in VibeCheck's sidebar as usual, with their settings.
 
 Your toys' settings are the same as with Bluetooth: a toy you set up before picks them up again.
 
+VibeCheck remembers addresses that connected. Next time, open the list next to **Intiface address** to pick one, name it (for example *Phone*), or forget it.
+
 ## While you play
 
 - **Keep Intiface open and the phone awake.** If the phone sleeps or Intiface closes, VibeCheck loses the connection: your toys disconnect and stop, VibeCheck tells you once, and it keeps trying to reconnect every few seconds. Start Intiface's server again and your toys come back.
-- **Wi-Fi adds a little delay** compared with Bluetooth on your computer. If toys feel laggy, a lower **Update Rate** in the toy's settings can help.
+- **Wi-Fi adds a little delay** compared with Bluetooth on your computer. If toys feel laggy, a lower **Update rate** in the toy's settings can help.
 - Use it on a **network you trust**: the connection between VibeCheck and Intiface isn't encrypted.
 
 ## Going back to Bluetooth
 
-Choose **This computer (Bluetooth)** under **Settings > Toys > Toy connection**. Toys connected through Intiface disconnect, and VibeCheck uses your computer's Bluetooth again. **Reset VibeCheck settings** also switches back.
+Set **Toy connection** to **Bluetooth** in **Settings > Toys**. Toys connected through Intiface disconnect, and VibeCheck uses your computer's Bluetooth again. **Reset VibeCheck settings** also switches back.
 
 ## If it won't connect
 
-The status line under **Toy connection** says why. Common causes:
+Hover the light next to **Toy connection** to see why. Common causes:
 
 - **Intiface's server isn't started.** Press **Start Server** in Intiface.
 - **The address is wrong.** Check it against what Intiface shows; the number after the colon (the port) matters too.

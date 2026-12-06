@@ -22,17 +22,17 @@
 ## Finding your toys in VibeCheck
 
 1. Turn your toy on.
-2. Turn VibeCheck on with the **On/Off** switch at the top of the sidebar.
-3. Press **Look for toys** in the sidebar's **Toys** section. (When no toys are online, the same button is in step 2 of the checklist on the home screen.)
-4. VibeCheck scans for the **Scan length** set in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#scan-length) (30 seconds by default); a bar under the button shows the time left. Press the button again to stop early.
-5. Each toy appears under **Connected** as soon as it connects, while the scan carries on. Its battery shows as *Pending* for a few seconds until VibeCheck has read it.
+2. Turn VibeCheck on with **Power** (the ring) at the top of the sidebar.
+3. Press **Look for toys** under the toys in the sidebar. (When no toys are online, the same button is in step 2 of the checklist on the home screen.)
+4. VibeCheck searches for the **Scan time** set in [Settings > Toys](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#scan-time) (30 seconds by default); the button shows the seconds left, with a line under it that empties. Press the button again to stop early.
+5. Each toy appears at the top of the list, with a green light, as soon as it connects, while the search carries on. Its battery shows a waiting icon (hover: *Reading the battery*) for a few seconds until VibeCheck has read it.
 
 Notes:
 
-- VibeCheck must be on before it can scan. If it is off, pressing the button shows a reminder instead. To have the button turn VibeCheck on for you, switch on **Turn on when scanning** in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings).
-- With **Scan On Disconnect** on (in Settings), VibeCheck scans automatically when a toy disconnects, to try to reconnect it. That scan stops after the scan length too.
+- VibeCheck must be on before it can search. If it is off, pressing the button shows a reminder instead. To have the button turn VibeCheck on for you, switch on **Auto-on** in [Settings > Toys](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#auto-on).
+- With **Rescan** on (in Settings > Toys), VibeCheck searches automatically when a toy disconnects, to try to reconnect it. That search stops after the scan time too.
 - Lovense toys can also connect through Lovense's USB dongle. Only the newer dongle (the kind your computer sees as an input device) is supported; the older serial dongle no longer is.
-- Toys you have connected before stay in the sidebar under **Saved** while they are offline, with their settings kept. To forget one, open it and use the trash icon ([Removing a toy](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#removing-a-toy)).
+- Toys you have connected before stay in the sidebar, greyed out, while they are offline, with their settings kept. To forget one, open it and use **More > Delete toy** ([Removing a toy](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#removing-a-toy)).
 - The scan button's wording changes with the [theme](https://github.com/SutekhVRC/VibeCheck/wiki/Themes) (for example "Scan for toys" or "SCAN").
 
 ## Common Bluetooth Issues

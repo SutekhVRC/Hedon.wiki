@@ -28,7 +28,7 @@ All the addresses below are avatar parameter names. On the wire they start with 
 
 | Set it to | While VibeCheck is | What happens |
 |---|---|---|
-| `true` | **Off** | VibeCheck turns on and scans for toys for the [Scan length](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#scan-length) set in Settings (30 seconds by default) |
+| `true` | **Off** | VibeCheck turns on and scans for toys for the [Scan time](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#scan-time) set in Settings > Toys (30 seconds by default) |
 | `false` | **On** | VibeCheck turns off and stops any scan in progress |
 
 Anything else does nothing: `true` while it's already on, or `false` while it's already off. That makes it safe to wire to a menu toggle.
@@ -57,7 +57,7 @@ Vagina      Vulva       Wrist
 
 `vibecheck/api/panic` (bool)
 
-Set it to `true` to stop every toy at once, exactly like the **Stop all toys** button or **Ctrl + Alt + P**. A float of `0.5` or more also counts as `true`. Works while VibeCheck is on.
+Set it to `true` to stop every toy at once, exactly like the **Stop** button in the sidebar or **Ctrl + Alt + P**. A float of `0.5` or more also counts as `true`. Works while VibeCheck is on.
 
 It can only stop: setting it back to `false` does nothing, so toys stay stopped until you press **Resume** in the app. That way a parameter that gets stuck or flips by accident can never start your toys again.
 
@@ -67,7 +67,7 @@ A menu button or a "safe word" contact works well for this. More in [Panic Stop]
 
 `vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery` (float, `0.0` to `1.0`)
 
-VibeCheck sends the toy's battery level to your avatar, where `0.0` is empty and `1.0` is full. Turn it on per toy with **OSC Data** in [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#osc-data).
+VibeCheck sends the toy's battery level to your avatar, where `0.0` is empty and `1.0` is full. Turn it on per toy with **OSC data** in [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#osc-data).
 
 The easy way to get the name right is to click the clipboard icon next to *OSC Data* while the toy is connected. If you're writing it by hand:
 

@@ -1,6 +1,6 @@
 # Themes
 
-Dress VibeCheck up however you like. Pick a theme in **Settings > Theme**. It changes straight away and remembers your choice.
+Dress VibeCheck up however you like. Pick a theme in **Settings > Appearance**. It changes straight away and remembers your choice.
 
 ![Themes](images/themes.png)
 
@@ -11,14 +11,13 @@ Dress VibeCheck up however you like. Pick a theme in **Settings > Theme**. It ch
 | **Cute** | Pastel pink and lilac on dark plum, with cat ears and paw prints |
 | **Fox Den** | Warm browns, orange and cream, with fox ears, leaves and paw prints |
 | **Midnight** | Deep blue and teal under a faint starfield |
+| **Dark** | Flat near-black charcoal with crisp text and one muted pink accent. No glows, patterns or ears |
 | **Hardline** | Brutalist cyberpunk: black and grey with hazard yellow and red, sharp corners, hard shadows, monospace text and circuit traces |
 | **Neon Kitten** | Hot pink and cyan neon on deep violet, with kitten ears, hearts and sparkles |
 | **Hellfire** | Crimson and hot pink on near-black with gold embers, devil horns, flames and pitchforks. It "summons" toys |
 | **Latex** | Shiny black with latex red and chrome silver, glossy panels, O-rings, chains and heart padlocks. It finds "playthings" |
 
 Themes also recolour the logo, and a few have their own way of saying things. Fox Den, for example, "sniffs" for toys instead of scanning.
-
-The screenshot above was taken before Hellfire and Latex were added.
 
 ## Making your own theme
 

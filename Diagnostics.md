@@ -2,13 +2,13 @@
 
 Not sure if VRChat is sending anything, or why a toy isn't reacting? The **Diagnostics** page shows everything VibeCheck receives from VRChat, live, and what each toy's settings make of it.
 
-Open it with the pulse icon next to **Settings** at the bottom of the sidebar. In the collapsed sidebar it's the square above the Settings gear. VibeCheck needs to be **on** to show anything.
+Open it with **Diagnostics**, just above **Settings** at the bottom of the sidebar. VibeCheck needs to be **on** to show anything.
 
-<!-- Screenshot needed: the Diagnostics page, Values tab, with avatar parameters and a toy. -->
+![Diagnostics](images/diagnostics.png)
 
 ## Why use it instead of an OSC tool
 
-While VibeCheck is on, it listens on its OSC port (shown in **Settings > Connection**), so it already sees everything VRChat sends. You don't need to close VibeCheck and open another OSC tool to check.
+While VibeCheck is on, it listens on its OSC port (shown in **Settings > VRChat**), so it already sees everything VRChat sends. You don't need to close VibeCheck and open another OSC tool to check.
 
 Switching between tools while VRChat is running can leave the port with nobody listening for a moment. VRChat counts every failed send, and after a few it logs "OSC sending failed too often" and **stops sending OSC until you restart VRChat**. This is especially likely on Linux through Proton. Using Diagnostics avoids that completely.
 
@@ -33,7 +33,7 @@ Below that there's a section for **each connected toy**. For each motor, you can
 - what each step makes of it (its mode, such as Smooth or Rate, then its levels);
 - what it last **sent** to the motor.
 
-The sent value is before **Master intensity** is applied.
+The sent value is before **Intensity** (in Settings) is applied.
 
 If the parameter is changing but the toy isn't, this shows where it stops: for example a parameter name that doesn't match, an SPS input filter that filters everything out, or a range that keeps the level at 0.
 
