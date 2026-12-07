@@ -2,9 +2,22 @@
 
 Press **Settings** at the bottom of the sidebar. Almost everything here saves the moment you change it; the tick in the status bar shows each save.
 
-The page is in sections: **Toys**, **VRChat**, **General**, **Appearance**, **Troubleshooting** and **About**. Jump to one from the list on the left, or type in **Find a setting** at the top to show only matching settings (for example `port` or `scan`). Each setting has a short name; hover it for what it does.
+The page is in sections: **General**, **Toys**, **VRChat**, **Appearance**, **Troubleshooting** and **About**. Jump to one from the list on the left, or type in **Find a setting** at the top to show only matching settings (for example `port` or `scan`). Each setting has a short name; hover it for what it does.
 
 ![Settings page](images/settings.png)
+
+## General
+
+Little quality-of-life switches.
+
+| Setting | When it's on |
+|---|---|
+| **Minimize on exit** | Closing the window sends VibeCheck to the system tray instead of quitting it |
+| **Notifications** | You get a desktop notification when a toy connects or disconnects |
+| **Toy settings open** | A toy's page opens with its [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-settings) (OSC data, anatomy, update rate) already showing |
+| **Advanced** | Each motor's [More](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#more) settings (idle speed, flip input, smoothing) are already open |
+
+Every setting on this page, including your theme and whether the sidebar is collapsed, is saved in VibeCheck's config file (`Config.json`). They're kept when you update, and come along if you copy your config to another computer.
 
 ## Toys
 
@@ -72,19 +85,6 @@ Set the addresses yourself. If you haven't changed VRChat's OSC ports, leave the
 Editing either one brings up **Apply** and **Revert** buttons. Applying reconnects VibeCheck straight away (toys stop briefly); there's no need to turn it off and on.
 
 Switching between Automatic and Manual also reconnects on its own.
-
-## General
-
-Little quality-of-life switches.
-
-| Setting | When it's on |
-|---|---|
-| **Minimize on exit** | Closing the window sends VibeCheck to the system tray instead of quitting it |
-| **Notifications** | You get a desktop notification when a toy connects or disconnects |
-| **Toy settings open** | A toy's page opens with its [Toy settings](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#toy-settings) (OSC data, anatomy, update rate) already showing |
-| **Advanced** | Each motor's [More](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List#more) settings (idle speed, flip input, smoothing) are already open |
-
-Every setting on this page, including your theme and whether the sidebar is collapsed, is saved in VibeCheck's config file (`Config.json`). They're kept when you update, and come along if you copy your config to another computer.
 
 ## Appearance
 
