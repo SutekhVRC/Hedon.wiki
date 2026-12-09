@@ -1,4 +1,4 @@
-![](https://github.com/SutekhVRC/Hedon/blob/main/docs/HedonBanner.png)
+![Hedon](images/hedon-banner.png)
 
 An app to connect Bluetooth sex toys to your VRChat avatar using VRChat's OSC.
 
