@@ -10,7 +10,7 @@ Click a toy in the sidebar to open its page.
   - **Test** (the ▶) runs the motor you picked (see [The motor switch and Test](#the-motor-switch-and-test)).
   - **Toy settings** (the toy icon) shows the [settings for the whole toy](#toy-settings).
   - **More** (the three dots) has **Copy its OSC battery address** and **Delete toy** ([Removing a toy](#removing-a-toy)).
-- **The motor tabs** sit under the header, one per motor (*Vibrator 1*, *Rotator 1* and so on), each with its motor's icon. A light on the icon shows whether that motor is on, and the number beside its name is how many parameters drive it. Hover a tab to see, while VibeCheck runs, how hard the motor is going. The motor's **On/Off** switch is at the right end of the tabs.
+- **The motor tabs** sit under the header, one per motor (*Vibrator 1*, *Rotator 1* and so on), each with its motor's icon. A light on the icon shows whether that motor is on, and the number beside its name is how many parameters drive it. Hover a tab to see, while Hedon runs, how hard the motor is going. The motor's **On/Off** switch is at the right end of the tabs.
 - **Under the tabs** are the settings for the motor you picked, in two sections: **Input** and **Output**.
 
 ![Toy page](images/toy_page.png)
@@ -36,7 +36,7 @@ That's all you need to get going. The rest of this page is about tuning the feel
 
 ## Toy settings
 
-These apply to the whole toy rather than one motor. Press **Toy settings** (the toy icon) in the header to show them above the motor's settings. If you'd rather they were always open, switch on **Toy settings open** in [Settings > General](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#general).
+These apply to the whole toy rather than one motor. Press **Toy settings** (the toy icon) in the header to show them above the motor's settings. If you'd rather they were always open, switch on **Toy settings open** in [Settings > General](https://github.com/SutekhVRC/Hedon/wiki/Hedon-Settings#general).
 
 ### OSC data
 
@@ -45,21 +45,21 @@ Sends the toy's battery level to your avatar, so you can show it in a menu or on
 It looks like this:
 
 ```
-vibecheck/osc_data/{toy_name}/{toy_duplicate_id}/battery
+hedon/osc_data/{toy_name}/{toy_duplicate_id}/battery
 ```
 
 - `toy_name` is the toy's name in lowercase, with spaces turned into underscores.
 - `toy_duplicate_id` tells two of the same toy apart. It starts at `0`, so if you only have one of that toy it's always `0`.
 
-The value is a float from `0.0` (empty) to `1.0` (full). Battery is the only thing sent right now. More detail is on the [OSC API page](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features#vibecheck-osc-api).
+The value is a float from `0.0` (empty) to `1.0` (full). Battery is the only thing sent right now. More detail is on the [OSC API page](https://github.com/SutekhVRC/Hedon/wiki/Advanced-Features#hedon-osc-api).
 
 ### Anatomy
 
-A label saying where the toy goes. On its own it does nothing. It becomes useful with the [OSC API](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features#vibecheck-osc-api), which can switch every toy with a given label on or off at once. For example, an avatar with several toggleable SPS sockets could turn on everything tagged `Vagina` and turn off everything tagged `Anus` from a single menu toggle.
+A label saying where the toy goes. On its own it does nothing. It becomes useful with the [OSC API](https://github.com/SutekhVRC/Hedon/wiki/Advanced-Features#hedon-osc-api), which can switch every toy with a given label on or off at once. For example, an avatar with several toggleable SPS sockets could turn on everything tagged `Vagina` and turn off everything tagged `Anus` from a single menu toggle.
 
 ### Update rate
 
-How many times per second VibeCheck talks to the toy over Bluetooth, from 1 to 20 Hz. Higher feels snappier, but uses more battery, and some toys can't keep up.
+How many times per second Hedon talks to the toy over Bluetooth, from 1 to 20 Hz. Higher feels snappier, but uses more battery, and some toys can't keep up.
 
 If your toy stutters, freezes or acts up (linear/stroker toys are the usual suspects), turn this down. Most toys are happy somewhere around 10 to 20.
 
@@ -70,7 +70,7 @@ Each motor has its own settings, in two sections: **Input** (what drives the mot
 ### The motor switch and Test
 
 - **On/Off**, at the right end of the motor tabs, turns this motor on or off. A motor that's off ignores everything. Turning it off while it's running stops it straight away (a stroker returns to the bottom).
-- **Test**, in the header, runs the motor at a power you choose, so you can feel it without going into VRChat. Switch the test on, drag **Test power**, and it stops when you close the panel. Test is greyed out if the toy isn't connected or if **Idle speed** is above 0. Hover over it to see which. Test follows **Intensity** from [Settings > Toys](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#intensity), and does nothing while a [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop) is on.
+- **Test**, in the header, runs the motor at a power you choose, so you can feel it without going into VRChat. Switch the test on, drag **Test power**, and it stops when you close the panel. Test is greyed out if the toy isn't connected or if **Idle speed** is above 0. Hover over it to see which. Test follows **Intensity** from [Settings > Toys](https://github.com/SutekhVRC/Hedon/wiki/Hedon-Settings#intensity), and does nothing while a [Panic Stop](https://github.com/SutekhVRC/Hedon/wiki/Panic-Stop) is on.
 
 ### Input
 
@@ -78,19 +78,19 @@ Each motor has its own settings, in two sections: **Input** (what drives the mot
 
 The avatar parameters that drive this motor. Floats and booleans both work.
 
-**Picking a parameter.** While VRChat is running with OSC on, VibeCheck reads your current avatar's parameters, and clicking into a parameter's box lists them:
+**Picking a parameter.** While VRChat is running with OSC on, Hedon reads your current avatar's parameters, and clicking into a parameter's box lists them:
 
 - With nothing typed, it shows your avatar's own parameters (contacts, toggles and so on). Type to search everything, including SPS, TPS, VRCFury-generated and VRChat built-in parameters. Capitals don't matter when searching.
 - Pick one with a click, or with the arrow keys and Enter.
-- Whole-number (int) parameters are listed but greyed out: VibeCheck can only use floats and booleans.
+- Whole-number (int) parameters are listed but greyed out: Hedon can only use floats and booleans.
 - Parameters this motor already uses are marked "in use".
 
-You can always type a name yourself (after the `/avatar/parameters/` prefix shown in the box), for example to set a toy up for another avatar. The **Input** heading shows whether VibeCheck can see your avatar ("Your avatar: 142 parameters", or "Avatar parameters unavailable: VRChat not found"), with a button to read it again. It notices avatar changes by itself.
+You can always type a name yourself (after the `/avatar/parameters/` prefix shown in the box), for example to set a toy up for another avatar. The **Input** heading shows whether Hedon can see your avatar ("Your avatar: 142 parameters", or "Avatar parameters unavailable: VRChat not found"), with a button to read it again. It notices avatar changes by itself.
 
-**Warnings.** Once you leave the box, VibeCheck checks the parameter against your current avatar:
+**Warnings.** Once you leave the box, Hedon checks the parameter against your current avatar:
 
 - **"Your current avatar has no parameter named …"**: the toy won't react to it on this avatar. If you probably meant one that exists (different capitals, or a letter or two off), it offers **Use …** to fix it in one click. Parameter names are case-sensitive in VRChat.
-- **Int parameters** get a note that VibeCheck can't use them.
+- **Int parameters** get a note that Hedon can't use them.
 - **Generated by VRCFury**: parameters VRCFury makes (names like `VF12_Something`) can change when the avatar is rebuilt. If a toy stops reacting after you update your avatar, pick the parameter again.
 
 Warnings are just warnings: if you set the toy up for a different avatar, ignore them.
@@ -106,7 +106,7 @@ Ready-made support for penetration systems, so you don't have to wire up the par
 | Processor | Use it when |
 |---|---|
 | **None** | You only want your own parameters to drive the motor |
-| **SPS** | Your avatar uses [SPS](https://vrcfury.com/sps/), older or SPS 3. See [Avatar Setup](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup#sps) |
+| **SPS** | Your avatar uses [SPS](https://vrcfury.com/sps/), older or SPS 3. See [Avatar Setup](https://github.com/SutekhVRC/Hedon/wiki/Avatar-Setup#sps) |
 | **TPS** | Your avatar uses [TPS](https://www.poiyomi.com/TPS/wizard). Follows the deepest orifice or penetrator |
 
 You can use a processor and your own parameters together on the same motor.
@@ -151,7 +151,7 @@ A few details worth knowing:
 
 The weakest and strongest the motor will go, from 0 to 100. Anything above the top is capped, and anything weaker than the bottom (but not zero) gets bumped up to it. Lower the top if the toy is too intense, or raise the bottom so light touches still register. Drag either end, or click the numbers to type.
 
-**Intensity** in [Settings > Toys](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#intensity) applies on top of this, to every toy.
+**Intensity** in [Settings > Toys](https://github.com/SutekhVRC/Hedon/wiki/Hedon-Settings#intensity) applies on top of this, to every toy.
 
 If you see an arrows icon next to the name, **Flip input** is on.
 
@@ -161,7 +161,7 @@ Only for linear (stroker) motors: how quickly to ask the toy to move, in millise
 
 ### More
 
-Click **More** at the bottom of **Output** to open these. To keep it open, switch on **Advanced** in [Settings > General](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#general).
+Click **More** at the bottom of **Output** to open these. To keep it open, switch on **Advanced** in [Settings > General](https://github.com/SutekhVRC/Hedon/wiki/Hedon-Settings#general).
 
 | Setting | What it does | Range | Shows up when |
 |---|---|---|---|
@@ -172,7 +172,7 @@ Click **More** at the bottom of **Output** to open these. To keep it open, switc
 | **Rate wind-down** | How quickly the motor winds down once you stop moving. Higher stops sooner | 0.1 to 2 | Something uses Rate |
 | **Constant level** | Power used in Constant mode. `0.65` means 65% | 0.01 to 1 | Something uses Constant |
 
-**Idle speed** starts as soon as VibeCheck knows the parameter is at 0: when VibeCheck turns on (it reads your avatar's current values from VRChat), after an avatar change, or when VRChat sends a 0. With VibeCheck off, the toy stays off. While Idle Speed is above 0, the **Test** button is unavailable.
+**Idle speed** starts as soon as Hedon knows the parameter is at 0: when Hedon turns on (it reads your avatar's current values from VRChat), after an avatar change, or when VRChat sends a 0. With Hedon off, the toy stays off. While Idle Speed is above 0, the **Test** button is unavailable.
 
 **Flip input** is for toys that work backwards, where 0 is full power and 100 is off. If your toy does the opposite of what you expect, try this.
 
@@ -198,11 +198,11 @@ Click **More** at the bottom of **Output** to open these. To keep it open, switc
 
 **Two toys, two holes.** Give each toy the **SPS** processor, and give each one a different **Input filter** tag for its socket.
 
-**A gentle background hum.** Set **Idle speed** to something low like 5 to 10. It starts once VibeCheck is on and keeps going between interactions.
+**A gentle background hum.** Set **Idle speed** to something low like 5 to 10. It starts once Hedon is on and keeps going between interactions.
 
-**The toy is too much.** Lower the top of **Range**. The motor still follows the input, it just caps out lower. To turn *every* toy down while keeping the full range of feel, use **Intensity** in [Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings#toys).
+**The toy is too much.** Lower the top of **Range**. The motor still follows the input, it just caps out lower. To turn *every* toy down while keeping the full range of feel, use **Intensity** in [Settings](https://github.com/SutekhVRC/Hedon/wiki/Hedon-Settings#toys).
 
-**I need it to stop, now.** Press the **Stop** button (the square) in the sidebar, or **Ctrl + Alt + P**. See [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop).
+**I need it to stop, now.** Press the **Stop** button (the square) in the sidebar, or **Ctrl + Alt + P**. See [Panic Stop](https://github.com/SutekhVRC/Hedon/wiki/Panic-Stop).
 
 **Speed, not depth.** Set the mode to `Rate`, then tune **Rate sensitivity** until your usual stroke speed feels right.
 

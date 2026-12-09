@@ -1,22 +1,22 @@
-**[Home](https://github.com/SutekhVRC/VibeCheck/wiki)**
+**[Home](https://github.com/SutekhVRC/Hedon/wiki)**
 
 **Getting started**
-- [VibeCheck App Setup](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-App-Setup)
-- [Connecting Toys](https://github.com/SutekhVRC/VibeCheck/wiki/Connecting-Toys)
-- [Intiface Central](https://github.com/SutekhVRC/VibeCheck/wiki/Intiface-Central) (no Bluetooth on your PC)
-- [Avatar Setup](https://github.com/SutekhVRC/VibeCheck/wiki/Avatar-Setup)
+- [Hedon App Setup](https://github.com/SutekhVRC/Hedon/wiki/Hedon-App-Setup)
+- [Connecting Toys](https://github.com/SutekhVRC/Hedon/wiki/Connecting-Toys)
+- [Intiface Central](https://github.com/SutekhVRC/Hedon/wiki/Intiface-Central) (no Bluetooth on your PC)
+- [Avatar Setup](https://github.com/SutekhVRC/Hedon/wiki/Avatar-Setup)
 
-**Using VibeCheck**
-- [Toy Options List](https://github.com/SutekhVRC/VibeCheck/wiki/Toy-Options-List)
-- [VibeCheck Settings](https://github.com/SutekhVRC/VibeCheck/wiki/VibeCheck-Settings)
-- [Panic Stop](https://github.com/SutekhVRC/VibeCheck/wiki/Panic-Stop)
-- [Themes](https://github.com/SutekhVRC/VibeCheck/wiki/Themes)
-- [Advanced Features](https://github.com/SutekhVRC/VibeCheck/wiki/Advanced-Features)
+**Using Hedon**
+- [Toy Options List](https://github.com/SutekhVRC/Hedon/wiki/Toy-Options-List)
+- [Hedon Settings](https://github.com/SutekhVRC/Hedon/wiki/Hedon-Settings)
+- [Panic Stop](https://github.com/SutekhVRC/Hedon/wiki/Panic-Stop)
+- [Themes](https://github.com/SutekhVRC/Hedon/wiki/Themes)
+- [Advanced Features](https://github.com/SutekhVRC/Hedon/wiki/Advanced-Features)
 
 **Help**
-- [Diagnostics](https://github.com/SutekhVRC/VibeCheck/wiki/Diagnostics)
-- [FAQ](https://github.com/SutekhVRC/VibeCheck/wiki/FAQ)
+- [Diagnostics](https://github.com/SutekhVRC/Hedon/wiki/Diagnostics)
+- [FAQ](https://github.com/SutekhVRC/Hedon/wiki/FAQ)
 - [Discord](https://discord.gg/C8ACSGSyfq)
 
 **Other**
-- [Commercial TOS](https://github.com/SutekhVRC/VibeCheck/wiki/Commercial-TOS)
+- [Commercial TOS](https://github.com/SutekhVRC/Hedon/wiki/Commercial-TOS)

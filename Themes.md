@@ -1,12 +1,12 @@
 # Themes
 
-Dress VibeCheck up however you like. Pick a theme in **Settings > Appearance**. It changes straight away and remembers your choice.
+Dress Hedon up however you like. Pick a theme in **Settings > Appearance**. It changes straight away and remembers your choice.
 
 ![Themes](images/themes.png)
 
 | Theme | Vibe |
 |---|---|
-| **VibeCheck** (default) | The logo's coral and purple on deep wine, with soft neon glows and faint kiss marks |
+| **Hedon** (default) | The logo's coral and purple on deep wine, with soft neon glows and faint kiss marks |
 | **Comfy** | Warm charcoal with apricot and oat, and a soft knitted texture. Sweater weather |
 | **Cute** | Pastel pink and lilac on dark plum, with cat ears and paw prints |
 | **Fox Den** | Warm browns, orange and cream, with fox ears, leaves and paw prints |
@@ -21,10 +21,10 @@ Themes also recolour the logo, and a few have their own way of saying things. Fo
 
 ## Making your own theme
 
-Have a look in mind? Themes are small files in the app's source code, so making one means building VibeCheck from source.
+Have a look in mind? Themes are small files in the app's source code, so making one means building Hedon from source.
 
-Each theme is a single file in [`src/theme/themes/`](https://github.com/SutekhVRC/VibeCheck/tree/main/src/theme/themes). You pick colours for a set of roles (background, panels, main accent and so on), and if you like you can add ears, a background pattern, an icon, a corner style, shadows and a font. Drop the file in and it shows up in the theme picker on its own.
+Each theme is a single file in [`src/theme/themes/`](https://github.com/SutekhVRC/Hedon/tree/main/src/theme/themes). You pick colours for a set of roles (background, panels, main accent and so on), and if you like you can add ears, a background pattern, an icon, a corner style, shadows and a font. Drop the file in and it shows up in the theme picker on its own.
 
-The full guide, including what each colour role is used for, is in [`src/theme/README.md`](https://github.com/SutekhVRC/VibeCheck/blob/main/src/theme/README.md).
+The full guide, including what each colour role is used for, is in [`src/theme/README.md`](https://github.com/SutekhVRC/Hedon/blob/main/src/theme/README.md).
 
 Made one you love? Show it off in the [Discord](https://discord.gg/C8ACSGSyfq) or open a pull request.

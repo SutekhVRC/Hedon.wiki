@@ -1,14 +1,14 @@
 # Diagnostics
 
-Not sure if VRChat is sending anything, or why a toy isn't reacting? The **Diagnostics** page shows everything VibeCheck receives from VRChat, live, and what each toy's settings make of it.
+Not sure if VRChat is sending anything, or why a toy isn't reacting? The **Diagnostics** page shows everything Hedon receives from VRChat, live, and what each toy's settings make of it.
 
-Open it with **Diagnostics**, just above **Settings** at the bottom of the sidebar. VibeCheck needs to be **on** to show anything.
+Open it with **Diagnostics**, just above **Settings** at the bottom of the sidebar. Hedon needs to be **on** to show anything.
 
 ![Diagnostics](images/diagnostics.png)
 
 ## Why use it instead of an OSC tool
 
-While VibeCheck is on, it listens on its OSC port (shown in **Settings > VRChat**), so it already sees everything VRChat sends. You don't need to close VibeCheck and open another OSC tool to check.
+While Hedon is on, it listens on its OSC port (shown in **Settings > VRChat**), so it already sees everything VRChat sends. You don't need to close Hedon and open another OSC tool to check.
 
 Switching between tools while VRChat is running can leave the port with nobody listening for a moment. VRChat counts every failed send, and after a few it logs "OSC sending failed too often" and **stops sending OSC until you restart VRChat**. This is especially likely on Linux through Proton. Using Diagnostics avoids that completely.
 
@@ -26,7 +26,7 @@ Switching between tools while VRChat is running can leave the port with nobody l
 Things to know:
 - VRChat only sends a parameter when it **changes**. A parameter that's still at its default won't show up until it moves.
 - The list starts over when you change avatar, so it only ever shows your current avatar.
-- When VibeCheck turns on, and after each avatar change, it reads your avatar's current values from VRChat's OSCQuery, so toys match your avatar straight away (and SPS settings VRChat never sends, such as an SPS 3 plug's length, are known). Values read that way have a small **OSCQuery** tag, which goes away once VRChat sends the parameter itself.
+- When Hedon turns on, and after each avatar change, it reads your avatar's current values from VRChat's OSCQuery, so toys match your avatar straight away (and SPS settings VRChat never sends, such as an SPS 3 plug's length, are known). Values read that way have a small **OSCQuery** tag, which goes away once VRChat sends the parameter itself.
 
 Below that there's a section for **each connected toy**. For each motor, you can follow every input step by step:
 - the input processor (SPS or TPS) or each parameter;
@@ -39,18 +39,18 @@ If the parameter is changing but the toy isn't, this shows where it stops: for e
 
 ## OSC log
 
-Every OSC message VibeCheck receives, newest first, including:
+Every OSC message Hedon receives, newest first, including:
 - parameters **no toy uses**, so you can find the name you need;
 - values the toys can't use, such as Int or text values;
 - avatar changes, highlighted;
-- values VibeCheck read from VRChat's **OSCQuery**: SPS settings one by one, marked "from OSCQuery" in a different colour, and one line for how many other values were read. It also says if VibeCheck couldn't reach VRChat's OSCQuery. If you use SPS 3 and a plug or socket doesn't react, check here that its `LengthMult2` or `DepthRadius` was found;
-- **events**, in italics: VRChat or a toy **connected** or **disconnected**, and a toy **started** or **stopped** moving. A toy counts as stopped once all its motors have been off for a second. Toys are shown by VibeCheck's internal name, such as `toy:lovense_lush:0`. If a toy stops when you didn't expect it to, look here for `vrchat disconnected` or the toy disconnecting.
+- values Hedon read from VRChat's **OSCQuery**: SPS settings one by one, marked "from OSCQuery" in a different colour, and one line for how many other values were read. It also says if Hedon couldn't reach VRChat's OSCQuery. If you use SPS 3 and a plug or socket doesn't react, check here that its `LengthMult2` or `DepthRadius` was found;
+- **events**, in italics: VRChat or a toy **connected** or **disconnected**, and a toy **started** or **stopped** moving. A toy counts as stopped once all its motors have been off for a second. Toys are shown by Hedon's internal name, such as `toy:lovense_lush:0`. If a toy stops when you didn't expect it to, look here for `vrchat disconnected` or the toy disconnecting.
 
 ## Tools
 
 - **Filter:** type part of a name, such as `OGB/` for SPS or `Boop`, to show only matching values or messages.
-- **Pause:** freezes the page so you can read it. VibeCheck keeps working while it's paused, and resuming shows the latest values.
+- **Pause:** freezes the page so you can read it. Hedon keeps working while it's paused, and resuming shows the latest values.
 - **Clear:** empties the page. Values come back as soon as they next change.
 - **Copy:** copies what's shown as text, ready to paste into a bug report or the [Discord](https://discord.gg/C8ACSGSyfq).
 
-Diagnostics only runs while the page is open, so it doesn't slow VibeCheck down the rest of the time.
+Diagnostics only runs while the page is open, so it doesn't slow Hedon down the rest of the time.
