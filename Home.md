@@ -15,4 +15,4 @@ Hedon's guides moved to its website, so they're all in one place.
 - [FAQ](https://hedon.sutekh.gay/guide/faq/)
 - [For avatar creators](https://hedon.sutekh.gay/legal/avatar-creators/)
 
-Need help? [Join the Discord](https://discord.gg/C8ACSGSyfq).
+Need help? [Join the Discord](https://discord.gg/nuBFFd6abF).
